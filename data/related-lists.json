@@ -1,0 +1,90 @@
+[
+  {
+    "repository": "ANative-Lab/Awesome-Self-Evolving-Agents",
+    "url": "https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents",
+    "description": {
+      "en": "Single-agent, multi-agent, and domain-specific optimization; formerly hosted under EvoAgentX.",
+      "zh": "单 agent、多 agent 和领域优化；原地址位于 EvoAgentX。"
+    }
+  },
+  {
+    "repository": "EvoMap/awesome-agent-evolution",
+    "url": "https://github.com/EvoMap/awesome-agent-evolution",
+    "description": {
+      "en": "Agent evolution, memory, protocols, platforms, optimization, and evaluation.",
+      "zh": "Agent 演进、记忆、协议、平台、优化和评测。"
+    }
+  },
+  {
+    "repository": "handsome-rich/Awesome-Auto-Research-Tools",
+    "url": "https://github.com/handsome-rich/Awesome-Auto-Research-Tools",
+    "description": {
+      "en": "Research systems, literature tools, experiment execution, writing, and skills.",
+      "zh": "科研系统、文献工具、实验执行、写作和 skills。"
+    }
+  },
+  {
+    "repository": "leezythu/Awesome-Harness-Self-Improvement",
+    "url": "https://github.com/leezythu/Awesome-Harness-Self-Improvement",
+    "description": {
+      "en": "Harness optimization, autonomous research loops, and evaluators that close the loop.",
+      "zh": "Harness 优化、自主科研循环和闭环评测。"
+    }
+  },
+  {
+    "repository": "lobehub/awesome-rsi",
+    "url": "https://github.com/lobehub/awesome-rsi",
+    "description": {
+      "en": "Model-level and harness-level RSI, automated AI R&D, and operational terminology.",
+      "zh": "模型级和 harness 级 RSI、自动化 AI R&D 及操作性术语。"
+    }
+  },
+  {
+    "repository": "Omni-Scientist/Awesome-AI-Scientist",
+    "url": "https://github.com/Omni-Scientist/Awesome-AI-Scientist",
+    "description": {
+      "en": "AI scientists, research workbenches, components, domains, datasets, and benchmarks.",
+      "zh": "AI 科学家、科研工作台、组件、领域、数据集和基准。"
+    }
+  },
+  {
+    "repository": "Omni-Scientist/Awesome-RSI",
+    "url": "https://github.com/Omni-Scientist/Awesome-RSI",
+    "description": {
+      "en": "Focused reading list for mechanisms that improve the mechanism producing improvements.",
+      "zh": "聚焦负责产生改进的机制也被改进的递归方法。"
+    }
+  },
+  {
+    "repository": "ResearAI/Awesome-AI-Scientist",
+    "url": "https://github.com/ResearAI/Awesome-AI-Scientist",
+    "description": {
+      "en": "Knowledge acquisition, ideation, verification, review, and research evolution.",
+      "zh": "知识获取、创意、验证、审查和科研演进。"
+    }
+  },
+  {
+    "repository": "webfuse-com/awesome-autoresearch",
+    "url": "https://github.com/webfuse-com/awesome-autoresearch",
+    "description": {
+      "en": "Autoresearch descendants, research agents, hardware ports, and domain adaptations.",
+      "zh": "Autoresearch 衍生项目、科研 agent、硬件移植和领域改编。"
+    }
+  },
+  {
+    "repository": "worldbench/awesome-ai-auto-research",
+    "url": "https://github.com/worldbench/awesome-ai-auto-research",
+    "description": {
+      "en": "Resources organized by stages of the academic research lifecycle.",
+      "zh": "按学术研究生命周期各阶段组织的资源。"
+    }
+  },
+  {
+    "repository": "XMUDeepLIT/Awesome-Self-Evolving-Agents",
+    "url": "https://github.com/XMUDeepLIT/Awesome-Self-Evolving-Agents",
+    "description": {
+      "en": "Model-centric, environment-centric, and model–environment co-evolution.",
+      "zh": "模型中心、环境中心和模型–环境共同进化。"
+    }
+  }
+]

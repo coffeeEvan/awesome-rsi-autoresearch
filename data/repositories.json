@@ -1,0 +1,598 @@
+[
+  {
+    "name": "AutoResearchClaw",
+    "repository": "aiming-lab/AutoResearchClaw",
+    "url": "https://github.com/aiming-lab/AutoResearchClaw",
+    "category": "research_systems",
+    "subcategory": "End-to-end research",
+    "description": {
+      "en": "Research pipeline connecting ideation, experiments, human collaboration, and paper generation.",
+      "zh": "连接创意生成、实验执行、人机协作与论文产出的科研流水线。"
+    },
+    "improvement_targets": [
+      "research_artifact",
+      "memory"
+    ],
+    "research_stages": [
+      "ideation",
+      "experiment",
+      "analysis",
+      "writing",
+      "review"
+    ],
+    "domains": [
+      "general"
+    ],
+    "code_license": "MIT",
+    "release_status": "open-source",
+    "verified_at": "2026-10-27",
+    "evidence_url": "https://github.com/aiming-lab/AutoResearchClaw#readme"
+  },
+  {
+    "name": "RD-Agent",
+    "repository": "microsoft/RD-Agent",
+    "url": "https://github.com/microsoft/RD-Agent",
+    "category": "research_systems",
+    "subcategory": "Data-driven R&D",
+    "description": {
+      "en": "Data-driven R&D agent connecting research proposals with implementation and evaluation in ML engineering and quantitative research.",
+      "zh": "连接研究提出、实现与评测的数据驱动研发 agent，覆盖机器学习工程和量化研究。"
+    },
+    "improvement_targets": [
+      "code",
+      "research_artifact"
+    ],
+    "research_stages": [
+      "ideation",
+      "experiment",
+      "analysis"
+    ],
+    "domains": [
+      "ml",
+      "quant"
+    ],
+    "code_license": "MIT",
+    "release_status": "open-source",
+    "verified_at": "2026-10-27",
+    "evidence_url": "https://github.com/microsoft/RD-Agent#readme"
+  },
+  {
+    "name": "OpenResearch",
+    "repository": "alphaXiv/OpenResearch",
+    "url": "https://github.com/alphaXiv/OpenResearch",
+    "category": "research_systems",
+    "subcategory": "Research workbench",
+    "description": {
+      "en": "Research workspace with autonomous experiment loops, isolated agent sessions, and a Git-based experiment tree.",
+      "zh": "具备自主实验循环、独立 agent 会话和 Git 实验树的科研工作台。"
+    },
+    "improvement_targets": [
+      "research_artifact"
+    ],
+    "research_stages": [
+      "literature",
+      "ideation",
+      "experiment",
+      "analysis"
+    ],
+    "domains": [
+      "general"
+    ],
+    "code_license": "MIT",
+    "release_status": "open-source",
+    "verified_at": "2026-10-27",
+    "evidence_url": "https://github.com/alphaXiv/OpenResearch#readme"
+  },
+  {
+    "name": "ARIS",
+    "repository": "wanshuiyin/Auto-claude-code-research-in-sleep",
+    "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
+    "category": "research_systems",
+    "subcategory": "Skill-based research workflow",
+    "description": {
+      "en": "Research workflow delivered as skills, with experiment execution and independent cross-model review.",
+      "zh": "以 skills 交付的科研工作流，连接实验执行与独立跨模型审查。"
+    },
+    "improvement_targets": [
+      "research_artifact"
+    ],
+    "research_stages": [
+      "literature",
+      "ideation",
+      "experiment",
+      "review",
+      "writing"
+    ],
+    "domains": [
+      "general"
+    ],
+    "code_license": "MIT",
+    "release_status": "open-source",
+    "verified_at": "2026-10-27",
+    "evidence_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep#readme"
+  },
+  {
+    "name": "DiscoveryRSI",
+    "repository": "Gen-Verse/DiscoveryRSI",
+    "url": "https://github.com/Gen-Verse/DiscoveryRSI",
+    "category": "research_systems",
+    "subcategory": "Hypothesis-centered research",
+    "description": {
+      "en": "Hypothesis-centered research combining a versioned research graph, task compilation, contribution attribution, and recursive learning.",
+      "zh": "以假设为中心，结合版本化研究图、任务编译、贡献归因和递归学习的科研系统。"
+    },
+    "improvement_targets": [
+      "model",
+      "harness",
+      "research_artifact"
+    ],
+    "research_stages": [
+      "ideation",
+      "experiment",
+      "review"
+    ],
+    "domains": [
+      "life_science",
+      "battery"
+    ],
+    "code_license": "Apache-2.0",
+    "release_status": "open-source",
+    "verified_at": "2026-10-27",
+    "evidence_url": "https://github.com/Gen-Verse/DiscoveryRSI#readme",
+    "release_notes": {
+      "en": "Public harness; model and data terms are documented separately.",
+      "zh": "公开 harness；模型与数据的授权条件单独说明。"
+    }
+  },
+  {
+    "name": "SkillOpt",
+    "repository": "microsoft/SkillOpt",
+    "url": "https://github.com/microsoft/SkillOpt",
+    "category": "self_improvement",
+    "subcategory": "Skill optimization",
+    "description": {
+      "en": "Optimizes agent skills with batched updates and validation gates while keeping model weights fixed.",
+      "zh": "在模型权重固定时，使用批次更新和验证关卡优化 agent skills。"
+    },
+    "improvement_targets": [
+      "skills"
+    ],
+    "research_stages": [],
+    "domains": [
+      "general"
+    ],
+    "code_license": "MIT",
+    "release_status": "open-source",
+    "verified_at": "2026-10-27",
+    "evidence_url": "https://github.com/microsoft/SkillOpt#readme"
+  },
+  {
+    "name": "Meta-Harness",
+    "repository": "stanford-iris-lab/meta-harness",
+    "url": "https://github.com/stanford-iris-lab/meta-harness",
+    "category": "self_improvement",
+    "subcategory": "Harness and code evolution",
+    "description": {
+      "en": "Searches task-specific harnesses around a fixed model, with memory and coding-agent reference experiments.",
+      "zh": "围绕固定模型搜索任务 harness，包含记忆系统和编程 agent 的参考实验。"
+    },
+    "improvement_targets": [
+      "harness",
+      "memory"
+    ],
+    "research_stages": [],
+    "domains": [
+      "coding",
+      "classification"
+    ],
+    "code_license": "MIT",
+    "release_status": "open-source",
+    "verified_at": "2026-10-27",
+    "evidence_url": "https://github.com/stanford-iris-lab/meta-harness#readme"
+  },
+  {
+    "name": "RRSI",
+    "repository": "google-research/rrsi",
+    "url": "https://github.com/google-research/rrsi",
+    "category": "self_improvement",
+    "subcategory": "Harness and code evolution",
+    "description": {
+      "en": "Regularizes agent-harness improvement to reduce overfitting and preserve generalization across tasks.",
+      "zh": "对 agent harness 改进施加正则化，减少过拟合并保留跨任务泛化能力。"
+    },
+    "improvement_targets": [
+      "harness",
+      "code",
+      "skills",
+      "memory"
+    ],
+    "research_stages": [],
+    "domains": [
+      "coding",
+      "legal",
+      "engineering"
+    ],
+    "code_license": "Apache-2.0",
+    "release_status": "open-source",
+    "verified_at": "2026-10-27",
+    "evidence_url": "https://github.com/google-research/rrsi#readme"
+  },
+  {
+    "name": "HyperAgents",
+    "repository": "facebookresearch/HyperAgents",
+    "url": "https://github.com/facebookresearch/HyperAgents",
+    "category": "self_improvement",
+    "subcategory": "Self-referential agent evolution",
+    "description": {
+      "en": "Self-referential agents that improve task agents and the meta-agent responsible for their improvement.",
+      "zh": "自指式 agent，改进任务 agent 及负责产生改进的 meta-agent。"
+    },
+    "improvement_targets": [
+      "harness",
+      "code"
+    ],
+    "research_stages": [],
+    "domains": [
+      "general"
+    ],
+    "code_license": "CC-BY-NC-SA-4.0",
+    "release_status": "restricted-source",
+    "verified_at": "2026-10-27",
+    "evidence_url": "https://github.com/facebookresearch/HyperAgents#readme"
+  },
+  {
+    "name": "AntOmniEvo",
+    "repository": "ant-research/AntOmniEvo",
+    "url": "https://github.com/ant-research/AntOmniEvo",
+    "category": "self_improvement",
+    "subcategory": "General artifact optimization",
+    "description": {
+      "en": "Agent-driven optimization of editable artifacts, including code, skills, and workflows, against repeatable evaluations.",
+      "zh": "通过 agent 编辑文件，在可重复评测下优化代码、skills 和工作流等可调对象。"
+    },
+    "improvement_targets": [
+      "code",
+      "skills",
+      "harness"
+    ],
+    "research_stages": [],
+    "domains": [
+      "general"
+    ],
+    "code_license": "Apache-2.0",
+    "release_status": "open-source",
+    "verified_at": "2026-10-27",
+    "evidence_url": "https://github.com/ant-research/AntOmniEvo#readme"
+  },
+  {
+    "name": "SIA",
+    "repository": "hexo-ai/sia",
+    "url": "https://github.com/hexo-ai/sia",
+    "category": "self_improvement",
+    "subcategory": "Model and harness co-evolution",
+    "description": {
+      "en": "Improves a task agent through both harness changes and model-weight updates.",
+      "zh": "通过 harness 修改与模型权重更新共同改进目标任务 agent。"
+    },
+    "improvement_targets": [
+      "model",
+      "harness"
+    ],
+    "research_stages": [],
+    "domains": [
+      "legal",
+      "mlsys",
+      "biology"
+    ],
+    "code_license": "MIT",
+    "release_status": "open-source",
+    "verified_at": "2026-10-27",
+    "evidence_url": "https://github.com/hexo-ai/sia#readme"
+  },
+  {
+    "name": "VERA",
+    "repository": "AutoMedBench/VERA",
+    "url": "https://github.com/AutoMedBench/VERA",
+    "category": "self_improvement",
+    "subcategory": "Model and harness co-evolution",
+    "description": {
+      "en": "Builds verifiable environments and uses attribution feedback to alternate model training and harness-skill updates.",
+      "zh": "构建可验证环境，并通过归因反馈交替进行模型训练和 harness skill 更新。"
+    },
+    "improvement_targets": [
+      "model",
+      "harness",
+      "skills",
+      "environment"
+    ],
+    "research_stages": [],
+    "domains": [
+      "cowork",
+      "medical"
+    ],
+    "code_license": "Apache-2.0",
+    "release_status": "open-source",
+    "verified_at": "2026-10-27",
+    "evidence_url": "https://github.com/AutoMedBench/VERA#readme",
+    "release_notes": {
+      "en": "Initial code release excludes the environment corpus and trained artifacts.",
+      "zh": "初始代码发布未包含环境语料和训练产物。"
+    }
+  },
+  {
+    "name": "RSI-Anything",
+    "repository": "Gen-Verse/RSI-Anything",
+    "url": "https://github.com/Gen-Verse/RSI-Anything",
+    "category": "self_improvement",
+    "subcategory": "World-model-guided improvement",
+    "description": {
+      "en": "Domain-general propose–predict–select–evaluate–learn loop using world-model predictions and external feedback.",
+      "zh": "使用世界模型预测与外部反馈，跨领域执行提出、预测、选择、评估和学习循环。"
+    },
+    "improvement_targets": [
+      "model",
+      "harness",
+      "environment"
+    ],
+    "research_stages": [],
+    "domains": [
+      "coding",
+      "gui",
+      "laboratory",
+      "chemistry",
+      "immunology"
+    ],
+    "code_license": "Apache-2.0",
+    "release_status": "open-source",
+    "verified_at": "2026-10-27",
+    "evidence_url": "https://github.com/Gen-Verse/RSI-Anything#readme",
+    "release_notes": {
+      "en": "Update mechanisms and prerequisites depend on the domain implementation.",
+      "zh": "更新机制与运行依赖随领域实现不同。"
+    }
+  },
+  {
+    "name": "IdeaScientist",
+    "repository": "jiarui-liu/IdeaScientist",
+    "url": "https://github.com/jiarui-liu/IdeaScientist",
+    "category": "research_components",
+    "subcategory": "Ideation and hypotheses",
+    "description": {
+      "en": "Grounded scientific ideation with gap-finder, innovator, and report-writer roles, plus role-specific training and evaluation.",
+      "zh": "通过 gap finder、innovator 和 report writer 生成有依据的科学创意，并提供分角色训练与评测。"
+    },
+    "improvement_targets": [
+      "model",
+      "research_artifact"
+    ],
+    "research_stages": [
+      "literature",
+      "ideation"
+    ],
+    "domains": [
+      "general"
+    ],
+    "code_license": "CC-BY-NC-4.0",
+    "release_status": "restricted-source",
+    "verified_at": "2026-10-27",
+    "evidence_url": "https://github.com/jiarui-liu/IdeaScientist#readme"
+  },
+  {
+    "name": "Prime Agent",
+    "repository": "PrimeIntellect-ai/prime-agent",
+    "url": "https://github.com/PrimeIntellect-ai/prime-agent",
+    "category": "infrastructure",
+    "subcategory": "Agent runtime",
+    "description": {
+      "en": "Long-running coding and research runtime with a persistent REPL, recursive language-model execution, and a continual harness.",
+      "zh": "结合持久 REPL、递归语言模型执行与 Continual Harness 的长程编程和科研运行框架。"
+    },
+    "improvement_targets": [
+      "harness",
+      "skills",
+      "memory"
+    ],
+    "research_stages": [],
+    "domains": [
+      "general"
+    ],
+    "code_license": "MIT",
+    "release_status": "open-source",
+    "verified_at": "2026-10-27",
+    "evidence_url": "https://github.com/PrimeIntellect-ai/prime-agent#readme"
+  },
+  {
+    "name": "Deer Workflow",
+    "repository": "deerwork-ai/deer-workflow",
+    "url": "https://github.com/deerwork-ai/deer-workflow",
+    "category": "infrastructure",
+    "subcategory": "Workflow orchestration",
+    "description": {
+      "en": "Code-defined workflow graphs that use coding agents to carry out semantic work within each node.",
+      "zh": "以代码定义执行图，并由 coding agents 完成各节点的语义工作。"
+    },
+    "improvement_targets": [],
+    "research_stages": [],
+    "domains": [
+      "general"
+    ],
+    "code_license": "MIT",
+    "release_status": "open-source",
+    "verified_at": "2026-10-27",
+    "evidence_url": "https://github.com/deerwork-ai/deer-workflow#readme"
+  },
+  {
+    "name": "Agent Lightning",
+    "repository": "microsoft/agent-lightning",
+    "url": "https://github.com/microsoft/agent-lightning",
+    "category": "infrastructure",
+    "subcategory": "Agent training infrastructure",
+    "description": {
+      "en": "Training infrastructure for improving agents, including reinforcement learning and coding-agent examples.",
+      "zh": "用于改进 agent 的训练基础设施，包含强化学习和编程 agent 示例。"
+    },
+    "improvement_targets": [
+      "model"
+    ],
+    "research_stages": [],
+    "domains": [
+      "general"
+    ],
+    "code_license": "MIT",
+    "release_status": "open-source",
+    "verified_at": "2026-10-27",
+    "evidence_url": "https://github.com/microsoft/agent-lightning#readme"
+  },
+  {
+    "name": "OpenRSI Index",
+    "repository": "OpenRSI-Foundation/OpenRSI-Index",
+    "url": "https://github.com/OpenRSI-Foundation/OpenRSI-Index",
+    "category": "benchmarks",
+    "subcategory": "RSI tasks and evaluation",
+    "description": {
+      "en": "Research tasks, execution logs, and an RSI harness for measuring improvement on realistic research workloads.",
+      "zh": "提供科研任务、执行记录与 RSI-Harness，评估真实研究工作负载上的改进能力。"
+    },
+    "improvement_targets": [],
+    "research_stages": [],
+    "domains": [
+      "pretraining",
+      "posttraining",
+      "mlsys",
+      "vision",
+      "robotics"
+    ],
+    "code_license": "Apache-2.0",
+    "release_status": "open-source",
+    "verified_at": "2026-10-27",
+    "evidence_url": "https://github.com/OpenRSI-Foundation/OpenRSI-Index#readme"
+  },
+  {
+    "name": "PostTrainBench",
+    "repository": "aisa-group/PostTrainBench",
+    "url": "https://github.com/aisa-group/PostTrainBench",
+    "category": "benchmarks",
+    "subcategory": "Autonomous AI R&D evaluation",
+    "description": {
+      "en": "Evaluates CLI agents that post-train a base language model under a fixed GPU and time budget.",
+      "zh": "评估 CLI agent 在固定 GPU 和时间预算下对基础语言模型进行 post-training 的能力。"
+    },
+    "improvement_targets": [],
+    "research_stages": [],
+    "domains": [
+      "posttraining"
+    ],
+    "code_license": "MIT",
+    "release_status": "open-source",
+    "verified_at": "2026-10-27",
+    "evidence_url": "https://github.com/aisa-group/PostTrainBench#readme"
+  },
+  {
+    "name": "Harbor",
+    "repository": "harbor-framework/harbor",
+    "url": "https://github.com/harbor-framework/harbor",
+    "category": "benchmarks",
+    "subcategory": "Evaluation harness and environments",
+    "description": {
+      "en": "Evaluation harness for running agents in reproducible environments, collecting trajectories, and scoring tasks.",
+      "zh": "在可复现环境中运行 agent、收集轨迹并评分的评测 harness。"
+    },
+    "improvement_targets": [],
+    "research_stages": [],
+    "domains": [
+      "general"
+    ],
+    "code_license": "Apache-2.0",
+    "release_status": "open-source",
+    "verified_at": "2026-10-27",
+    "evidence_url": "https://github.com/harbor-framework/harbor#readme"
+  },
+  {
+    "name": "Harvey LAB",
+    "repository": "harveyai/harvey-labs",
+    "url": "https://github.com/harveyai/harvey-labs",
+    "category": "benchmarks",
+    "subcategory": "Domain evaluation environments",
+    "description": {
+      "en": "Legal-work benchmark with tasks, supporting documents, rubrics, and an execution harness.",
+      "zh": "包含任务、配套材料、rubrics 和执行 harness 的法律工作基准。"
+    },
+    "improvement_targets": [],
+    "research_stages": [],
+    "domains": [
+      "legal"
+    ],
+    "code_license": "MIT",
+    "release_status": "open-source",
+    "verified_at": "2026-10-27",
+    "evidence_url": "https://github.com/harveyai/harvey-labs#readme"
+  },
+  {
+    "name": "EngDesign",
+    "repository": "AGI4Engineering/EngDesign",
+    "url": "https://github.com/AGI4Engineering/EngDesign",
+    "category": "benchmarks",
+    "subcategory": "Domain evaluation environments",
+    "description": {
+      "en": "Structured engineering-design tasks and evaluators, including the EngDesign-Open subset.",
+      "zh": "结构化工程设计任务与评测工具，包含 EngDesign-Open 子集。"
+    },
+    "improvement_targets": [],
+    "research_stages": [],
+    "domains": [
+      "engineering"
+    ],
+    "code_license": "MIT",
+    "release_status": "open-source",
+    "verified_at": "2026-10-27",
+    "evidence_url": "https://github.com/AGI4Engineering/EngDesign#readme",
+    "release_notes": {
+      "en": "Some tasks require proprietary software; EngDesign-Open has a separate runnable subset.",
+      "zh": "部分任务依赖专有软件；EngDesign-Open 提供单独的可运行子集。"
+    }
+  },
+  {
+    "name": "TradingAgents",
+    "repository": "TauricResearch/TradingAgents",
+    "url": "https://github.com/TauricResearch/TradingAgents",
+    "category": "applications",
+    "subcategory": "Finance and trading",
+    "description": {
+      "en": "Multi-agent financial analysis, trading decisions, and risk management with persistent decision records.",
+      "zh": "具有持久决策记录的多 agent 金融分析、交易决策与风险管理框架。"
+    },
+    "improvement_targets": [
+      "memory"
+    ],
+    "research_stages": [],
+    "domains": [
+      "finance"
+    ],
+    "code_license": "Apache-2.0",
+    "release_status": "open-source",
+    "verified_at": "2026-10-27",
+    "evidence_url": "https://github.com/TauricResearch/TradingAgents#readme"
+  },
+  {
+    "name": "SoL-Pi",
+    "repository": "NVlabs/SoL-Pi",
+    "url": "https://github.com/NVlabs/SoL-Pi",
+    "category": "infrastructure",
+    "subcategory": "Harness efficiency extension",
+    "description": {
+      "en": "Pi extension for action fusion, observation packing, evidence-preserving reduction, and online context compaction.",
+      "zh": "为 Pi 提供动作融合、观测打包、证据保留压缩和在线上下文压缩的扩展。"
+    },
+    "improvement_targets": [
+      "harness"
+    ],
+    "research_stages": [],
+    "domains": [
+      "general"
+    ],
+    "code_license": "MIT",
+    "release_status": "open-source",
+    "verified_at": "2026-10-27",
+    "evidence_url": "https://github.com/NVlabs/SoL-Pi#readme"
+  }
+]

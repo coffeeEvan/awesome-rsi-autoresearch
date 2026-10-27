@@ -1,0 +1,132 @@
+# Awesome RSI & AutoResearch
+
+精选自主科研系统、自进化方法、科研组件与评测环境，关注研究闭环和持续改进机制。
+
+[English](README.md) · [CC0 1.0](LICENSE)
+
+按项目角色浏览，结合改进对象、科研阶段和领域标签比较机制。
+
+## 目录
+
+- [自主科研系统](#research-systems)
+- [自进化与递归自改进](#self-improvement)
+- [科研组件](#research-components)
+- [运行与训练基础设施](#infrastructure)
+- [基准与环境](#benchmarks)
+- [领域应用](#applications)
+- [相关 Awesome 清单](#related-lists)
+- [分类与术语](docs/taxonomy.zh-CN.md)
+- [参与贡献](CONTRIBUTING.zh-CN.md)
+
+## 如何阅读
+
+**AutoResearch** 指科研工作自动化；**持续自改进** 指系统改变保留到下一轮；**严格 RSI** 则要求负责产生改进的机制本身也被改进。一个项目可以同时具备这些能力。
+
+目录包含 24 个项目。描述与许可证根据上游文档核查，条目核查日期见数据文件；收录不代表完成了安装或论文复现。`受限源码` 条目有非商业许可，模型和数据的条款需分别查看上游说明。
+
+<a id="research-systems"></a>
+
+## 自主科研系统
+
+提出研究问题或假设、组织实验，并根据证据推进研究的系统。
+
+| 项目 | 机制 | 标签 | 代码许可 |
+| --- | --- | --- | --- |
+| **[AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw)** | 连接创意生成、实验执行、人机协作与论文产出的科研流水线。 | `research_artifact` · `memory` | MIT |
+| **[RD-Agent](https://github.com/microsoft/RD-Agent)** | 连接研究提出、实现与评测的数据驱动研发 agent，覆盖机器学习工程和量化研究。 | `code` · `research_artifact` | MIT |
+| **[OpenResearch](https://github.com/alphaXiv/OpenResearch)** | 具备自主实验循环、独立 agent 会话和 Git 实验树的科研工作台。 | `research_artifact` | MIT |
+| **[ARIS](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)** | 以 skills 交付的科研工作流，连接实验执行与独立跨模型审查。 | `research_artifact` | MIT |
+| **[DiscoveryRSI](https://github.com/Gen-Verse/DiscoveryRSI)** | 以假设为中心，结合版本化研究图、任务编译、贡献归因和递归学习的科研系统。 公开 harness；模型与数据的授权条件单独说明。 | `model` · `harness` · `research_artifact` | Apache-2.0 |
+
+<a id="self-improvement"></a>
+
+## 自进化与递归自改进
+
+优化 skills、harness、代码、模型权重或负责产生改进的机制的方法与系统。
+
+| 项目 | 机制 | 标签 | 代码许可 |
+| --- | --- | --- | --- |
+| **[SkillOpt](https://github.com/microsoft/SkillOpt)** | 在模型权重固定时，使用批次更新和验证关卡优化 agent skills。 | `skills` | MIT |
+| **[Meta-Harness](https://github.com/stanford-iris-lab/meta-harness)** | 围绕固定模型搜索任务 harness，包含记忆系统和编程 agent 的参考实验。 | `harness` · `memory` | MIT |
+| **[RRSI](https://github.com/google-research/rrsi)** | 对 agent harness 改进施加正则化，减少过拟合并保留跨任务泛化能力。 | `harness` · `code` · `skills` | Apache-2.0 |
+| **[HyperAgents](https://github.com/facebookresearch/HyperAgents)** | 自指式 agent，改进任务 agent 及负责产生改进的 meta-agent。 | `harness` · `code` | CC-BY-NC-SA-4.0 · 受限源码 |
+| **[AntOmniEvo](https://github.com/ant-research/AntOmniEvo)** | 通过 agent 编辑文件，在可重复评测下优化代码、skills 和工作流等可调对象。 | `code` · `skills` · `harness` | Apache-2.0 |
+| **[SIA](https://github.com/hexo-ai/sia)** | 通过 harness 修改与模型权重更新共同改进目标任务 agent。 | `model` · `harness` | MIT |
+| **[VERA](https://github.com/AutoMedBench/VERA)** | 构建可验证环境，并通过归因反馈交替进行模型训练和 harness skill 更新。 初始代码发布未包含环境语料和训练产物。 | `model` · `harness` · `skills` | Apache-2.0 |
+| **[RSI-Anything](https://github.com/Gen-Verse/RSI-Anything)** | 使用世界模型预测与外部反馈，跨领域执行提出、预测、选择、评估和学习循环。 更新机制与运行依赖随领域实现不同。 | `model` · `harness` · `environment` | Apache-2.0 |
+
+<a id="research-components"></a>
+
+## 科研组件
+
+服务于创意、检索、实验、验证和写作等具体科研环节的工具。
+
+| 项目 | 机制 | 标签 | 代码许可 |
+| --- | --- | --- | --- |
+| **[IdeaScientist](https://github.com/jiarui-liu/IdeaScientist)** | 通过 gap finder、innovator 和 report writer 生成有依据的科学创意，并提供分角色训练与评测。 | `literature` · `ideation` | CC-BY-NC-4.0 · 受限源码 |
+
+<a id="infrastructure"></a>
+
+## 运行与训练基础设施
+
+Agent 运行框架、工作流编排、harness 扩展和训练基础设施。
+
+| 项目 | 机制 | 标签 | 代码许可 |
+| --- | --- | --- | --- |
+| **[Prime Agent](https://github.com/PrimeIntellect-ai/prime-agent)** | 结合持久 REPL、递归语言模型执行与 Continual Harness 的长程编程和科研运行框架。 | `harness` · `skills` · `memory` | MIT |
+| **[Deer Workflow](https://github.com/deerwork-ai/deer-workflow)** | 以代码定义执行图，并由 coding agents 完成各节点的语义工作。 | `general` | MIT |
+| **[Agent Lightning](https://github.com/microsoft/agent-lightning)** | 用于改进 agent 的训练基础设施，包含强化学习和编程 agent 示例。 | `model` | MIT |
+| **[SoL-Pi](https://github.com/NVlabs/SoL-Pi)** | 为 Pi 提供动作融合、观测打包、证据保留压缩和在线上下文压缩的扩展。 | `harness` | MIT |
+
+<a id="benchmarks"></a>
+
+## 基准与环境
+
+任务、评分、可复现环境、评测 harness 和科研执行记录。
+
+| 项目 | 机制 | 标签 | 代码许可 |
+| --- | --- | --- | --- |
+| **[OpenRSI Index](https://github.com/OpenRSI-Foundation/OpenRSI-Index)** | 提供科研任务、执行记录与 RSI-Harness，评估真实研究工作负载上的改进能力。 | `pretraining` · `posttraining` · `mlsys` | Apache-2.0 |
+| **[PostTrainBench](https://github.com/aisa-group/PostTrainBench)** | 评估 CLI agent 在固定 GPU 和时间预算下对基础语言模型进行 post-training 的能力。 | `posttraining` | MIT |
+| **[Harbor](https://github.com/harbor-framework/harbor)** | 在可复现环境中运行 agent、收集轨迹并评分的评测 harness。 | `general` | Apache-2.0 |
+| **[Harvey LAB](https://github.com/harveyai/harvey-labs)** | 包含任务、配套材料、rubrics 和执行 harness 的法律工作基准。 | `legal` | MIT |
+| **[EngDesign](https://github.com/AGI4Engineering/EngDesign)** | 结构化工程设计任务与评测工具，包含 EngDesign-Open 子集。 部分任务依赖专有软件；EngDesign-Open 提供单独的可运行子集。 | `engineering` | MIT |
+
+<a id="applications"></a>
+
+## 领域应用
+
+以具体业务或学科任务为主要交付的应用。
+
+| 项目 | 机制 | 标签 | 代码许可 |
+| --- | --- | --- | --- |
+| **[TradingAgents](https://github.com/TauricResearch/TradingAgents)** | 具有持久决策记录的多 agent 金融分析、交易决策与风险管理框架。 | `memory` | Apache-2.0 |
+
+<a id="related-lists"></a>
+
+## 相关 Awesome 清单
+
+- [ANative-Lab/Awesome-Self-Evolving-Agents](https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents) — 单 agent、多 agent 和领域优化；原地址位于 EvoAgentX。
+- [EvoMap/awesome-agent-evolution](https://github.com/EvoMap/awesome-agent-evolution) — Agent 演进、记忆、协议、平台、优化和评测。
+- [handsome-rich/Awesome-Auto-Research-Tools](https://github.com/handsome-rich/Awesome-Auto-Research-Tools) — 科研系统、文献工具、实验执行、写作和 skills。
+- [leezythu/Awesome-Harness-Self-Improvement](https://github.com/leezythu/Awesome-Harness-Self-Improvement) — Harness 优化、自主科研循环和闭环评测。
+- [lobehub/awesome-rsi](https://github.com/lobehub/awesome-rsi) — 模型级和 harness 级 RSI、自动化 AI R&D 及操作性术语。
+- [Omni-Scientist/Awesome-AI-Scientist](https://github.com/Omni-Scientist/Awesome-AI-Scientist) — AI 科学家、科研工作台、组件、领域、数据集和基准。
+- [Omni-Scientist/Awesome-RSI](https://github.com/Omni-Scientist/Awesome-RSI) — 聚焦负责产生改进的机制也被改进的递归方法。
+- [ResearAI/Awesome-AI-Scientist](https://github.com/ResearAI/Awesome-AI-Scientist) — 知识获取、创意、验证、审查和科研演进。
+- [webfuse-com/awesome-autoresearch](https://github.com/webfuse-com/awesome-autoresearch) — Autoresearch 衍生项目、科研 agent、硬件移植和领域改编。
+- [worldbench/awesome-ai-auto-research](https://github.com/worldbench/awesome-ai-auto-research) — 按学术研究生命周期各阶段组织的资源。
+- [XMUDeepLIT/Awesome-Self-Evolving-Agents](https://github.com/XMUDeepLIT/Awesome-Self-Evolving-Agents) — 模型中心、环境中心和模型–环境共同进化。
+
+## 维护目录
+
+项目条目统一维护在 [data/repositories.json](data/repositories.json)，相关清单位于 [data/related-lists.json](data/related-lists.json)。两种语言首页由同一数据生成。
+
+```bash
+python3 scripts/build.py
+python3 scripts/build.py --check
+```
+
+## 许可
+
+本合集的原创文字与目录数据采用 [CC0 1.0](LICENSE)。链接项目、模型和数据保留各自的许可证。

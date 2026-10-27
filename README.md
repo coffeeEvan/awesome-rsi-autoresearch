@@ -1,0 +1,132 @@
+# Awesome RSI & AutoResearch
+
+A curated collection of autonomous research systems, self-improvement methods, research components, and evaluation environments.
+
+[简体中文](README.zh-CN.md) · [CC0 1.0](LICENSE)
+
+Browse by project role and compare mechanisms through improvement targets, research stages, and domains.
+
+## Contents
+
+- [Autonomous Research Systems](#research-systems)
+- [Self-Improvement & RSI](#self-improvement)
+- [Research Components](#research-components)
+- [Infrastructure & Frameworks](#infrastructure)
+- [Benchmarks & Environments](#benchmarks)
+- [Domain Applications](#applications)
+- [Related Awesome Lists](#related-lists)
+- [Scope & Taxonomy](docs/taxonomy.md)
+- [Contributing](CONTRIBUTING.md)
+
+## How to Read This List
+
+**AutoResearch** automates research work. **Persistent self-improvement** carries system changes into later rounds. **Recursive self-improvement** additionally improves the mechanism that produces improvements. These capabilities can overlap.
+
+The catalog contains 24 projects. Descriptions and code licenses were reviewed against upstream documentation; review dates are recorded per entry. Inclusion does not imply an installation or reproduction result. Entries marked `Restricted source` have noncommercial terms. Model and dataset terms are documented separately upstream.
+
+<a id="research-systems"></a>
+
+## Autonomous Research Systems
+
+Systems that propose research questions or hypotheses, organize experiments, and use evidence to guide further research.
+
+| Project | Mechanism | Tags | Code license |
+| --- | --- | --- | --- |
+| **[AutoResearchClaw](https://github.com/aiming-lab/AutoResearchClaw)** | Research pipeline connecting ideation, experiments, human collaboration, and paper generation. | `research_artifact` · `memory` | MIT |
+| **[RD-Agent](https://github.com/microsoft/RD-Agent)** | Data-driven R&D agent connecting research proposals with implementation and evaluation in ML engineering and quantitative research. | `code` · `research_artifact` | MIT |
+| **[OpenResearch](https://github.com/alphaXiv/OpenResearch)** | Research workspace with autonomous experiment loops, isolated agent sessions, and a Git-based experiment tree. | `research_artifact` | MIT |
+| **[ARIS](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)** | Research workflow delivered as skills, with experiment execution and independent cross-model review. | `research_artifact` | MIT |
+| **[DiscoveryRSI](https://github.com/Gen-Verse/DiscoveryRSI)** | Hypothesis-centered research combining a versioned research graph, task compilation, contribution attribution, and recursive learning. Public harness; model and data terms are documented separately. | `model` · `harness` · `research_artifact` | Apache-2.0 |
+
+<a id="self-improvement"></a>
+
+## Self-Improvement & RSI
+
+Methods and systems that optimize skills, harnesses, code, model weights, or the mechanisms that produce improvements.
+
+| Project | Mechanism | Tags | Code license |
+| --- | --- | --- | --- |
+| **[SkillOpt](https://github.com/microsoft/SkillOpt)** | Optimizes agent skills with batched updates and validation gates while keeping model weights fixed. | `skills` | MIT |
+| **[Meta-Harness](https://github.com/stanford-iris-lab/meta-harness)** | Searches task-specific harnesses around a fixed model, with memory and coding-agent reference experiments. | `harness` · `memory` | MIT |
+| **[RRSI](https://github.com/google-research/rrsi)** | Regularizes agent-harness improvement to reduce overfitting and preserve generalization across tasks. | `harness` · `code` · `skills` | Apache-2.0 |
+| **[HyperAgents](https://github.com/facebookresearch/HyperAgents)** | Self-referential agents that improve task agents and the meta-agent responsible for their improvement. | `harness` · `code` | CC-BY-NC-SA-4.0 · Restricted source |
+| **[AntOmniEvo](https://github.com/ant-research/AntOmniEvo)** | Agent-driven optimization of editable artifacts, including code, skills, and workflows, against repeatable evaluations. | `code` · `skills` · `harness` | Apache-2.0 |
+| **[SIA](https://github.com/hexo-ai/sia)** | Improves a task agent through both harness changes and model-weight updates. | `model` · `harness` | MIT |
+| **[VERA](https://github.com/AutoMedBench/VERA)** | Builds verifiable environments and uses attribution feedback to alternate model training and harness-skill updates. Initial code release excludes the environment corpus and trained artifacts. | `model` · `harness` · `skills` | Apache-2.0 |
+| **[RSI-Anything](https://github.com/Gen-Verse/RSI-Anything)** | Domain-general propose–predict–select–evaluate–learn loop using world-model predictions and external feedback. Update mechanisms and prerequisites depend on the domain implementation. | `model` · `harness` · `environment` | Apache-2.0 |
+
+<a id="research-components"></a>
+
+## Research Components
+
+Tools for individual research stages, including ideation, retrieval, experimentation, verification, and writing.
+
+| Project | Mechanism | Tags | Code license |
+| --- | --- | --- | --- |
+| **[IdeaScientist](https://github.com/jiarui-liu/IdeaScientist)** | Grounded scientific ideation with gap-finder, innovator, and report-writer roles, plus role-specific training and evaluation. | `literature` · `ideation` | CC-BY-NC-4.0 · Restricted source |
+
+<a id="infrastructure"></a>
+
+## Infrastructure & Frameworks
+
+Agent runtimes, workflow orchestration, harness extensions, and training infrastructure.
+
+| Project | Mechanism | Tags | Code license |
+| --- | --- | --- | --- |
+| **[Prime Agent](https://github.com/PrimeIntellect-ai/prime-agent)** | Long-running coding and research runtime with a persistent REPL, recursive language-model execution, and a continual harness. | `harness` · `skills` · `memory` | MIT |
+| **[Deer Workflow](https://github.com/deerwork-ai/deer-workflow)** | Code-defined workflow graphs that use coding agents to carry out semantic work within each node. | `general` | MIT |
+| **[Agent Lightning](https://github.com/microsoft/agent-lightning)** | Training infrastructure for improving agents, including reinforcement learning and coding-agent examples. | `model` | MIT |
+| **[SoL-Pi](https://github.com/NVlabs/SoL-Pi)** | Pi extension for action fusion, observation packing, evidence-preserving reduction, and online context compaction. | `harness` | MIT |
+
+<a id="benchmarks"></a>
+
+## Benchmarks & Environments
+
+Tasks, evaluators, reproducible environments, evaluation harnesses, and research execution records.
+
+| Project | Mechanism | Tags | Code license |
+| --- | --- | --- | --- |
+| **[OpenRSI Index](https://github.com/OpenRSI-Foundation/OpenRSI-Index)** | Research tasks, execution logs, and an RSI harness for measuring improvement on realistic research workloads. | `pretraining` · `posttraining` · `mlsys` | Apache-2.0 |
+| **[PostTrainBench](https://github.com/aisa-group/PostTrainBench)** | Evaluates CLI agents that post-train a base language model under a fixed GPU and time budget. | `posttraining` | MIT |
+| **[Harbor](https://github.com/harbor-framework/harbor)** | Evaluation harness for running agents in reproducible environments, collecting trajectories, and scoring tasks. | `general` | Apache-2.0 |
+| **[Harvey LAB](https://github.com/harveyai/harvey-labs)** | Legal-work benchmark with tasks, supporting documents, rubrics, and an execution harness. | `legal` | MIT |
+| **[EngDesign](https://github.com/AGI4Engineering/EngDesign)** | Structured engineering-design tasks and evaluators, including the EngDesign-Open subset. Some tasks require proprietary software; EngDesign-Open has a separate runnable subset. | `engineering` | MIT |
+
+<a id="applications"></a>
+
+## Domain Applications
+
+Applications whose primary output serves a specific business or scientific domain.
+
+| Project | Mechanism | Tags | Code license |
+| --- | --- | --- | --- |
+| **[TradingAgents](https://github.com/TauricResearch/TradingAgents)** | Multi-agent financial analysis, trading decisions, and risk management with persistent decision records. | `memory` | Apache-2.0 |
+
+<a id="related-lists"></a>
+
+## Related Awesome Lists
+
+- [ANative-Lab/Awesome-Self-Evolving-Agents](https://github.com/ANative-Lab/Awesome-Self-Evolving-Agents) — Single-agent, multi-agent, and domain-specific optimization; formerly hosted under EvoAgentX.
+- [EvoMap/awesome-agent-evolution](https://github.com/EvoMap/awesome-agent-evolution) — Agent evolution, memory, protocols, platforms, optimization, and evaluation.
+- [handsome-rich/Awesome-Auto-Research-Tools](https://github.com/handsome-rich/Awesome-Auto-Research-Tools) — Research systems, literature tools, experiment execution, writing, and skills.
+- [leezythu/Awesome-Harness-Self-Improvement](https://github.com/leezythu/Awesome-Harness-Self-Improvement) — Harness optimization, autonomous research loops, and evaluators that close the loop.
+- [lobehub/awesome-rsi](https://github.com/lobehub/awesome-rsi) — Model-level and harness-level RSI, automated AI R&D, and operational terminology.
+- [Omni-Scientist/Awesome-AI-Scientist](https://github.com/Omni-Scientist/Awesome-AI-Scientist) — AI scientists, research workbenches, components, domains, datasets, and benchmarks.
+- [Omni-Scientist/Awesome-RSI](https://github.com/Omni-Scientist/Awesome-RSI) — Focused reading list for mechanisms that improve the mechanism producing improvements.
+- [ResearAI/Awesome-AI-Scientist](https://github.com/ResearAI/Awesome-AI-Scientist) — Knowledge acquisition, ideation, verification, review, and research evolution.
+- [webfuse-com/awesome-autoresearch](https://github.com/webfuse-com/awesome-autoresearch) — Autoresearch descendants, research agents, hardware ports, and domain adaptations.
+- [worldbench/awesome-ai-auto-research](https://github.com/worldbench/awesome-ai-auto-research) — Resources organized by stages of the academic research lifecycle.
+- [XMUDeepLIT/Awesome-Self-Evolving-Agents](https://github.com/XMUDeepLIT/Awesome-Self-Evolving-Agents) — Model-centric, environment-centric, and model–environment co-evolution.
+
+## Maintaining the Catalog
+
+Project entries live in [data/repositories.json](data/repositories.json); related lists live in [data/related-lists.json](data/related-lists.json). Both homepages are generated from the same data.
+
+```bash
+python3 scripts/build.py
+python3 scripts/build.py --check
+```
+
+## License
+
+Original catalog text and data are dedicated to the public domain under [CC0 1.0](LICENSE). Linked projects, models, and datasets retain their own licenses.
