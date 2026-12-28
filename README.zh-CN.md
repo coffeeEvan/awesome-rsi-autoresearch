@@ -22,7 +22,7 @@
 
 **AutoResearch** 指科研工作自动化；**持续自改进** 指系统改变保留到下一轮；**严格 RSI** 则要求负责产生改进的机制本身也被改进。一个项目可以同时具备这些能力。
 
-目录包含 24 个项目。描述与许可证根据上游文档核查，条目核查日期见数据文件；收录不代表完成了安装或论文复现。`受限源码` 条目有非商业许可，模型和数据的条款需分别查看上游说明。
+目录包含 32 个项目。描述与许可证根据上游文档核查，条目核查日期见数据文件；收录不代表完成了安装或论文复现。`受限源码` 条目有非商业许可，模型和数据的条款需分别查看上游说明。
 
 <a id="research-systems"></a>
 
@@ -37,6 +37,9 @@
 | **[OpenResearch](https://github.com/alphaXiv/OpenResearch)** | 具备自主实验循环、独立 agent 会话和 Git 实验树的科研工作台。 | `research_artifact` | MIT |
 | **[ARIS](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)** | 以 skills 交付的科研工作流，连接实验执行与独立跨模型审查。 | `research_artifact` | MIT |
 | **[DiscoveryRSI](https://github.com/Gen-Verse/DiscoveryRSI)** | 以假设为中心，结合版本化研究图、任务编译、贡献归因和递归学习的科研系统。 公开 harness；模型与数据的授权条件单独说明。 | `model` · `harness` · `research_artifact` | Apache-2.0 |
+| **[autoresearch](https://github.com/karpathy/autoresearch)** | 极简实验循环：agent 修改 LLM 训练代码、按固定五分钟预算训练、按实测改进保留或丢弃改动。上游无许可证文件。 | `code` · `research_artifact` | No license file |
+| **[AI Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2)** | 端到端自动科研系统，用实验树搜索从假设生成走到论文写作，采用自定义源码许可。 | `research_artifact` | AI Scientist Source Code License · 受限源码 |
+| **[Agentic Scientist](https://github.com/SakanaAI/AI-Scientist-v3)** | 把 coding agent 当作科学家编排：从任务规格出发提出想法、做实验、按 rubric 评测，再跑基线、消融与封存终评并写论文，全程在一个运行目录内。 | `research_artifact` · `code` | Apache-2.0 |
 
 <a id="self-improvement"></a>
 
@@ -54,6 +57,9 @@
 | **[SIA](https://github.com/hexo-ai/sia)** | 通过 harness 修改与模型权重更新共同改进目标任务 agent。 | `model` · `harness` | MIT |
 | **[VERA](https://github.com/AutoMedBench/VERA)** | 构建可验证环境，并通过归因反馈交替进行模型训练和 harness skill 更新。 初始代码发布未包含环境语料和训练产物。 | `model` · `harness` · `skills` | Apache-2.0 |
 | **[RSI-Anything](https://github.com/Gen-Verse/RSI-Anything)** | 使用世界模型预测与外部反馈，跨领域执行提出、预测、选择、评估和学习循环。 更新机制与运行依赖随领域实现不同。 | `model` · `harness` · `environment` | Apache-2.0 |
+| **[autocontext](https://github.com/greyhaven-ai/autocontext)** | 递归自改进 harness：按评测运行任务，保留有用经验与 playbook、丢弃死路，供后续迭代使用。 | `harness` · `memory` | Apache-2.0 |
+| **[HarnessMinusMinus](https://github.com/microsoft/HarnessMinusMinus)** | 把递归自改进用于优化 agent 执行图，在不换模型的前提下降低端到端 token 消耗。 | `harness` | Apache-2.0 |
+| **[NeoHorse-1](https://github.com/TokenRhythm/NeoHorse)** | 通过 agentic post-training 实现递归自改进，路由 harness 负责在不同模型能力间分发任务。 | `model` · `harness` | Apache-2.0 |
 
 <a id="research-components"></a>
 
@@ -77,6 +83,7 @@ Agent 运行框架、工作流编排、harness 扩展和训练基础设施。
 | **[Deer Workflow](https://github.com/deerwork-ai/deer-workflow)** | 以代码定义执行图，并由 coding agents 完成各节点的语义工作。 | `general` | MIT |
 | **[Agent Lightning](https://github.com/microsoft/agent-lightning)** | 用于改进 agent 的训练基础设施，包含强化学习和编程 agent 示例。 | `model` | MIT |
 | **[SoL-Pi](https://github.com/NVlabs/SoL-Pi)** | 为 Pi 提供动作融合、观测打包、证据保留压缩和在线上下文压缩的扩展。 | `harness` | MIT |
+| **[PenguinHarness](https://github.com/Prism-Shadow/penguin-harness)** | Harness 操作系统：在共享模型额度与记忆的底座上托管多个 agent 应用，内置 RSI 算法在模型不变时调优 agent。 | `harness` · `memory` · `skills` | Apache-2.0 |
 
 <a id="benchmarks"></a>
 
@@ -91,6 +98,7 @@ Agent 运行框架、工作流编排、harness 扩展和训练基础设施。
 | **[Harbor](https://github.com/harbor-framework/harbor)** | 在可复现环境中运行 agent、收集轨迹并评分的评测 harness。 | `general` | Apache-2.0 |
 | **[Harvey LAB](https://github.com/harveyai/harvey-labs)** | 包含任务、配套材料、rubrics 和执行 harness 的法律工作基准。 | `legal` | MIT |
 | **[EngDesign](https://github.com/AGI4Engineering/EngDesign)** | 结构化工程设计任务与评测工具，包含 EngDesign-Open 子集。 部分任务依赖专有软件；EngDesign-Open 提供单独的可运行子集。 | `engineering` | MIT |
+| **[RSI Eval](https://github.com/Danielxu0208/rsi_eval)** | 轻量 SDK 与 CLI，用统一的候选—评测—反馈接口在多个 agent 基准上评测 RSI 方法。 | `harness` | Apache-2.0 |
 
 <a id="applications"></a>
 

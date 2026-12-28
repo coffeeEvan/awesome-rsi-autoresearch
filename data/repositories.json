@@ -594,5 +594,214 @@
     "release_status": "open-source",
     "verified_at": "2026-10-27",
     "evidence_url": "https://github.com/NVlabs/SoL-Pi#readme"
+  },
+  {
+    "name": "autoresearch",
+    "repository": "karpathy/autoresearch",
+    "url": "https://github.com/karpathy/autoresearch",
+    "category": "research_systems",
+    "subcategory": "Autonomous experiment loop",
+    "description": {
+      "en": "Minimal loop where an agent edits LLM training code, trains for a fixed five-minute budget, and keeps or discards each change by measured improvement. No license file upstream.",
+      "zh": "极简实验循环：agent 修改 LLM 训练代码、按固定五分钟预算训练、按实测改进保留或丢弃改动。上游无许可证文件。"
+    },
+    "improvement_targets": [
+      "code",
+      "research_artifact"
+    ],
+    "research_stages": [
+      "experiment",
+      "analysis"
+    ],
+    "domains": [
+      "ml",
+      "pretraining"
+    ],
+    "code_license": "No license file",
+    "release_status": "open-source",
+    "verified_at": "2026-12-28",
+    "evidence_url": "https://github.com/karpathy/autoresearch#readme"
+  },
+  {
+    "name": "AI Scientist-v2",
+    "repository": "SakanaAI/AI-Scientist-v2",
+    "url": "https://github.com/SakanaAI/AI-Scientist-v2",
+    "category": "research_systems",
+    "subcategory": "End-to-end research",
+    "description": {
+      "en": "End-to-end agentic discovery system using tree search over experiments, from hypothesis generation to manuscript writing, under a custom source license.",
+      "zh": "端到端自动科研系统，用实验树搜索从假设生成走到论文写作，采用自定义源码许可。"
+    },
+    "improvement_targets": [
+      "research_artifact"
+    ],
+    "research_stages": [
+      "ideation",
+      "experiment",
+      "analysis",
+      "writing"
+    ],
+    "domains": [
+      "general",
+      "ml"
+    ],
+    "code_license": "AI Scientist Source Code License",
+    "release_status": "restricted-source",
+    "verified_at": "2026-12-28",
+    "evidence_url": "https://github.com/SakanaAI/AI-Scientist-v2#readme"
+  },
+  {
+    "name": "Agentic Scientist",
+    "repository": "SakanaAI/AI-Scientist-v3",
+    "url": "https://github.com/SakanaAI/AI-Scientist-v3",
+    "category": "research_systems",
+    "subcategory": "Coding-agent research pipeline",
+    "description": {
+      "en": "Orchestrates coding agents as scientists from a task spec: propose, experiment, evaluate against a rubric, then baselines, ablations, sealed final evaluation, and paper writing in one run directory.",
+      "zh": "把 coding agent 当作科学家编排：从任务规格出发提出想法、做实验、按 rubric 评测，再跑基线、消融与封存终评并写论文，全程在一个运行目录内。"
+    },
+    "improvement_targets": [
+      "research_artifact",
+      "code"
+    ],
+    "research_stages": [
+      "ideation",
+      "experiment",
+      "analysis",
+      "writing",
+      "review"
+    ],
+    "domains": [
+      "general",
+      "ml"
+    ],
+    "code_license": "Apache-2.0",
+    "release_status": "open-source",
+    "verified_at": "2026-12-28",
+    "evidence_url": "https://github.com/SakanaAI/AI-Scientist-v3#readme"
+  },
+  {
+    "name": "PenguinHarness",
+    "repository": "Prism-Shadow/penguin-harness",
+    "url": "https://github.com/Prism-Shadow/penguin-harness",
+    "category": "infrastructure",
+    "subcategory": "Self-evolving harness runtime",
+    "description": {
+      "en": "Harness OS hosting many agent apps on shared model tokens and memory, with built-in RSI algorithms that tune agents while the model stays fixed.",
+      "zh": "Harness 操作系统：在共享模型额度与记忆的底座上托管多个 agent 应用，内置 RSI 算法在模型不变时调优 agent。"
+    },
+    "improvement_targets": [
+      "harness",
+      "memory",
+      "skills"
+    ],
+    "research_stages": [],
+    "domains": [
+      "general",
+      "coding"
+    ],
+    "code_license": "Apache-2.0",
+    "release_status": "open-source",
+    "verified_at": "2026-12-28",
+    "evidence_url": "https://github.com/Prism-Shadow/penguin-harness#readme"
+  },
+  {
+    "name": "autocontext",
+    "repository": "greyhaven-ai/autocontext",
+    "url": "https://github.com/greyhaven-ai/autocontext",
+    "category": "self_improvement",
+    "subcategory": "Harness and memory evolution",
+    "description": {
+      "en": "Recursive self-improving harness that runs tasks against evaluation, keeps useful lessons and playbooks, and discards dead ends for later iterations.",
+      "zh": "递归自改进 harness：按评测运行任务，保留有用经验与 playbook、丢弃死路，供后续迭代使用。"
+    },
+    "improvement_targets": [
+      "harness",
+      "memory"
+    ],
+    "research_stages": [
+      "experiment",
+      "analysis"
+    ],
+    "domains": [
+      "general"
+    ],
+    "code_license": "Apache-2.0",
+    "release_status": "open-source",
+    "verified_at": "2026-12-28",
+    "evidence_url": "https://github.com/greyhaven-ai/autocontext#readme"
+  },
+  {
+    "name": "HarnessMinusMinus",
+    "repository": "microsoft/HarnessMinusMinus",
+    "url": "https://github.com/microsoft/HarnessMinusMinus",
+    "category": "self_improvement",
+    "subcategory": "Harness efficiency optimization",
+    "description": {
+      "en": "Recursive self-improvement applied to agent execution graphs to cut end-to-end token usage without changing the underlying model.",
+      "zh": "把递归自改进用于优化 agent 执行图，在不换模型的前提下降低端到端 token 消耗。"
+    },
+    "improvement_targets": [
+      "harness"
+    ],
+    "research_stages": [],
+    "domains": [
+      "general",
+      "mlsys"
+    ],
+    "code_license": "Apache-2.0",
+    "release_status": "open-source",
+    "verified_at": "2026-12-28",
+    "evidence_url": "https://github.com/microsoft/HarnessMinusMinus#readme"
+  },
+  {
+    "name": "NeoHorse-1",
+    "repository": "TokenRhythm/NeoHorse",
+    "url": "https://github.com/TokenRhythm/NeoHorse",
+    "category": "self_improvement",
+    "subcategory": "Model and harness co-evolution",
+    "description": {
+      "en": "Recursive self-improvement via agentic post-training with a routing harness that directs tasks across model capabilities.",
+      "zh": "通过 agentic post-training 实现递归自改进，路由 harness 负责在不同模型能力间分发任务。"
+    },
+    "improvement_targets": [
+      "model",
+      "harness"
+    ],
+    "research_stages": [
+      "experiment"
+    ],
+    "domains": [
+      "general",
+      "posttraining"
+    ],
+    "code_license": "Apache-2.0",
+    "release_status": "open-source",
+    "verified_at": "2026-12-28",
+    "evidence_url": "https://github.com/TokenRhythm/NeoHorse#readme"
+  },
+  {
+    "name": "RSI Eval",
+    "repository": "Danielxu0208/rsi_eval",
+    "url": "https://github.com/Danielxu0208/rsi_eval",
+    "category": "benchmarks",
+    "subcategory": "RSI evaluation interface",
+    "description": {
+      "en": "Lightweight SDK and CLI that evaluates RSI methods across agent benchmarks through one candidate-evaluate-feedback interface.",
+      "zh": "轻量 SDK 与 CLI，用统一的候选—评测—反馈接口在多个 agent 基准上评测 RSI 方法。"
+    },
+    "improvement_targets": [
+      "harness"
+    ],
+    "research_stages": [
+      "analysis"
+    ],
+    "domains": [
+      "general"
+    ],
+    "code_license": "Apache-2.0",
+    "release_status": "open-source",
+    "verified_at": "2026-12-28",
+    "evidence_url": "https://github.com/Danielxu0208/rsi_eval#readme"
   }
 ]

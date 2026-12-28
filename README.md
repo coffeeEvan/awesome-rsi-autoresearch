@@ -22,7 +22,7 @@ Browse by project role and compare mechanisms through improvement targets, resea
 
 **AutoResearch** automates research work. **Persistent self-improvement** carries system changes into later rounds. **Recursive self-improvement** additionally improves the mechanism that produces improvements. These capabilities can overlap.
 
-The catalog contains 24 projects. Descriptions and code licenses were reviewed against upstream documentation; review dates are recorded per entry. Inclusion does not imply an installation or reproduction result. Entries marked `Restricted source` have noncommercial terms. Model and dataset terms are documented separately upstream.
+The catalog contains 32 projects. Descriptions and code licenses were reviewed against upstream documentation; review dates are recorded per entry. Inclusion does not imply an installation or reproduction result. Entries marked `Restricted source` have noncommercial terms. Model and dataset terms are documented separately upstream.
 
 <a id="research-systems"></a>
 
@@ -37,6 +37,9 @@ Systems that propose research questions or hypotheses, organize experiments, and
 | **[OpenResearch](https://github.com/alphaXiv/OpenResearch)** | Research workspace with autonomous experiment loops, isolated agent sessions, and a Git-based experiment tree. | `research_artifact` | MIT |
 | **[ARIS](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)** | Research workflow delivered as skills, with experiment execution and independent cross-model review. | `research_artifact` | MIT |
 | **[DiscoveryRSI](https://github.com/Gen-Verse/DiscoveryRSI)** | Hypothesis-centered research combining a versioned research graph, task compilation, contribution attribution, and recursive learning. Public harness; model and data terms are documented separately. | `model` · `harness` · `research_artifact` | Apache-2.0 |
+| **[autoresearch](https://github.com/karpathy/autoresearch)** | Minimal loop where an agent edits LLM training code, trains for a fixed five-minute budget, and keeps or discards each change by measured improvement. No license file upstream. | `code` · `research_artifact` | No license file |
+| **[AI Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2)** | End-to-end agentic discovery system using tree search over experiments, from hypothesis generation to manuscript writing, under a custom source license. | `research_artifact` | AI Scientist Source Code License · Restricted source |
+| **[Agentic Scientist](https://github.com/SakanaAI/AI-Scientist-v3)** | Orchestrates coding agents as scientists from a task spec: propose, experiment, evaluate against a rubric, then baselines, ablations, sealed final evaluation, and paper writing in one run directory. | `research_artifact` · `code` | Apache-2.0 |
 
 <a id="self-improvement"></a>
 
@@ -54,6 +57,9 @@ Methods and systems that optimize skills, harnesses, code, model weights, or the
 | **[SIA](https://github.com/hexo-ai/sia)** | Improves a task agent through both harness changes and model-weight updates. | `model` · `harness` | MIT |
 | **[VERA](https://github.com/AutoMedBench/VERA)** | Builds verifiable environments and uses attribution feedback to alternate model training and harness-skill updates. Initial code release excludes the environment corpus and trained artifacts. | `model` · `harness` · `skills` | Apache-2.0 |
 | **[RSI-Anything](https://github.com/Gen-Verse/RSI-Anything)** | Domain-general propose–predict–select–evaluate–learn loop using world-model predictions and external feedback. Update mechanisms and prerequisites depend on the domain implementation. | `model` · `harness` · `environment` | Apache-2.0 |
+| **[autocontext](https://github.com/greyhaven-ai/autocontext)** | Recursive self-improving harness that runs tasks against evaluation, keeps useful lessons and playbooks, and discards dead ends for later iterations. | `harness` · `memory` | Apache-2.0 |
+| **[HarnessMinusMinus](https://github.com/microsoft/HarnessMinusMinus)** | Recursive self-improvement applied to agent execution graphs to cut end-to-end token usage without changing the underlying model. | `harness` | Apache-2.0 |
+| **[NeoHorse-1](https://github.com/TokenRhythm/NeoHorse)** | Recursive self-improvement via agentic post-training with a routing harness that directs tasks across model capabilities. | `model` · `harness` | Apache-2.0 |
 
 <a id="research-components"></a>
 
@@ -77,6 +83,7 @@ Agent runtimes, workflow orchestration, harness extensions, and training infrast
 | **[Deer Workflow](https://github.com/deerwork-ai/deer-workflow)** | Code-defined workflow graphs that use coding agents to carry out semantic work within each node. | `general` | MIT |
 | **[Agent Lightning](https://github.com/microsoft/agent-lightning)** | Training infrastructure for improving agents, including reinforcement learning and coding-agent examples. | `model` | MIT |
 | **[SoL-Pi](https://github.com/NVlabs/SoL-Pi)** | Pi extension for action fusion, observation packing, evidence-preserving reduction, and online context compaction. | `harness` | MIT |
+| **[PenguinHarness](https://github.com/Prism-Shadow/penguin-harness)** | Harness OS hosting many agent apps on shared model tokens and memory, with built-in RSI algorithms that tune agents while the model stays fixed. | `harness` · `memory` · `skills` | Apache-2.0 |
 
 <a id="benchmarks"></a>
 
@@ -91,6 +98,7 @@ Tasks, evaluators, reproducible environments, evaluation harnesses, and research
 | **[Harbor](https://github.com/harbor-framework/harbor)** | Evaluation harness for running agents in reproducible environments, collecting trajectories, and scoring tasks. | `general` | Apache-2.0 |
 | **[Harvey LAB](https://github.com/harveyai/harvey-labs)** | Legal-work benchmark with tasks, supporting documents, rubrics, and an execution harness. | `legal` | MIT |
 | **[EngDesign](https://github.com/AGI4Engineering/EngDesign)** | Structured engineering-design tasks and evaluators, including the EngDesign-Open subset. Some tasks require proprietary software; EngDesign-Open has a separate runnable subset. | `engineering` | MIT |
+| **[RSI Eval](https://github.com/Danielxu0208/rsi_eval)** | Lightweight SDK and CLI that evaluates RSI methods across agent benchmarks through one candidate-evaluate-feedback interface. | `harness` | Apache-2.0 |
 
 <a id="applications"></a>
 
