@@ -22,7 +22,7 @@
 
 **AutoResearch** 指科研工作自动化；**持续自改进** 指系统改变保留到下一轮；**严格 RSI** 则要求负责产生改进的机制本身也被改进。一个项目可以同时具备这些能力。
 
-目录包含 32 个项目。描述与许可证根据上游文档核查，条目核查日期见数据文件；收录不代表完成了安装或论文复现。`受限源码` 条目有非商业许可，模型和数据的条款需分别查看上游说明。
+目录包含 39 个项目。描述与许可证根据上游文档核查，条目核查日期见数据文件；收录不代表完成了安装或论文复现。`受限源码` 条目有非商业许可，模型和数据的条款需分别查看上游说明。
 
 <a id="research-systems"></a>
 
@@ -60,6 +60,10 @@
 | **[autocontext](https://github.com/greyhaven-ai/autocontext)** | 递归自改进 harness：按评测运行任务，保留有用经验与 playbook、丢弃死路，供后续迭代使用。 | `harness` · `memory` | Apache-2.0 |
 | **[HarnessMinusMinus](https://github.com/microsoft/HarnessMinusMinus)** | 把递归自改进用于优化 agent 执行图，在不换模型的前提下降低端到端 token 消耗。 | `harness` | Apache-2.0 |
 | **[NeoHorse-1](https://github.com/TokenRhythm/NeoHorse)** | 通过 agentic post-training 实现递归自改进，路由 harness 负责在不同模型能力间分发任务。 | `model` · `harness` | Apache-2.0 |
+| **[Gear](https://github.com/rsi-gear/gear)** | 两层 meta-learning 框架：内层 task agent 跑基准任务，外层 meta agent 提出 harness 修改（prompt、工具、工作流）并经评测筛选后保留；模型权重训练仍为实验功能。 | `harness` · `skills` | MIT |
+| **[Darwin Gödel Machine](https://github.com/jennyzzt/dgm)** | 开放式档案演化：coding agent 迭代改写自身代码库（包括负责产生后续改写的代码），每个变体先在编程基准上实证验证、通过后才进入档案。 | `code` · `harness` | Apache-2.0 |
+| **[Gödel Agent](https://github.com/Arvid-pku/Godel_Agent)** | 自指 agent：根据任务反馈与奖励在运行时检查并 monkey-patch 自身逻辑，负责改进 agent 的策略本身也是可编辑代码，而非固定的 meta-controller。 | `code` · `harness` | MIT |
+| **[OpenEvolve](https://github.com/algorithmicsuperintelligence/openevolve)** | 开源 AlphaEvolve 式演化 coding agent：LLM 变异标记的代码块，MAP-Elites 质量—多样性档案与带迁移的岛屿种群按用户提供的评测器筛选候选。 | `code` · `research_artifact` | Apache-2.0 |
 
 <a id="research-components"></a>
 
@@ -84,6 +88,9 @@ Agent 运行框架、工作流编排、harness 扩展和训练基础设施。
 | **[Agent Lightning](https://github.com/microsoft/agent-lightning)** | 用于改进 agent 的训练基础设施，包含强化学习和编程 agent 示例。 | `model` | MIT |
 | **[SoL-Pi](https://github.com/NVlabs/SoL-Pi)** | 为 Pi 提供动作融合、观测打包、证据保留压缩和在线上下文压缩的扩展。 | `harness` | MIT |
 | **[PenguinHarness](https://github.com/Prism-Shadow/penguin-harness)** | Harness 操作系统：在共享模型额度与记忆的底座上托管多个 agent 应用，内置 RSI 算法在模型不变时调优 agent。 | `harness` · `memory` · `skills` | Apache-2.0 |
+| **[Hermit](https://github.com/Infini-AI-Lab/hermit)** | 在冻结的模型与原 harness 外训练、评测并部署 harness adapter（指令、skills、记忆、工具），把 GEPA、SkillOpt、Meta-Harness、Harness²、ACE、RRSI 等演化方法统一到同一套 RL 式训练循环里。 | `harness` · `skills` · `memory` | Apache-2.0 |
+| **[CORAL](https://github.com/Human-Agent-Society/CORAL)** | Autoresearch 基础设施：多个 coding agent 在隔离的 git worktree 中并行实验，grader daemon 对每次提交打分，尝试、笔记与 skills 在共享状态中持久化，并以心跳反思和多岛迁移支持开放式发现。 | `code` · `research_artifact` · `skills` | Apache-2.0 |
+| **[Reef](https://github.com/Human-Agent-Society/reef)** | 以在线服务为先的持续学习基础设施：记录每次模型调用及其匹配的反馈，据此训练新权重或演化 harness（prompt、规则、skills），评测通过的版本在不中断服务的情况下发布。 | `model` · `harness` · `skills` | Apache-2.0 |
 
 <a id="benchmarks"></a>
 

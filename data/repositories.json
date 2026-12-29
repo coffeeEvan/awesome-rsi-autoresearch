@@ -803,5 +803,199 @@
     "release_status": "open-source",
     "verified_at": "2026-12-28",
     "evidence_url": "https://github.com/Danielxu0208/rsi_eval#readme"
+  },
+  {
+    "name": "Gear",
+    "repository": "rsi-gear/gear",
+    "url": "https://github.com/rsi-gear/gear",
+    "category": "self_improvement",
+    "subcategory": "Harness and code evolution",
+    "description": {
+      "en": "Two-level meta-learning framework: task agents run benchmarks in an inner loop while a meta agent proposes harness edits (prompts, tools, workflows) that are evaluated and selected in an outer loop; model-weight training is still experimental.",
+      "zh": "两层 meta-learning 框架：内层 task agent 跑基准任务，外层 meta agent 提出 harness 修改（prompt、工具、工作流）并经评测筛选后保留；模型权重训练仍为实验功能。"
+    },
+    "improvement_targets": [
+      "harness",
+      "skills"
+    ],
+    "research_stages": [
+      "experiment",
+      "analysis"
+    ],
+    "domains": [
+      "general",
+      "coding"
+    ],
+    "code_license": "MIT",
+    "release_status": "open-source",
+    "verified_at": "2026-12-29",
+    "evidence_url": "https://github.com/rsi-gear/gear#readme"
+  },
+  {
+    "name": "Hermit",
+    "repository": "Infini-AI-Lab/hermit",
+    "url": "https://github.com/Infini-AI-Lab/hermit",
+    "category": "infrastructure",
+    "subcategory": "Harness adapter training",
+    "description": {
+      "en": "Trains, evaluates, and deploys external harness adapters (instructions, skills, memory, tools) around a frozen model and harness, unifying GEPA, SkillOpt, Meta-Harness, Harness², ACE, RRSI and other evolution methods in one RL-style loop.",
+      "zh": "在冻结的模型与原 harness 外训练、评测并部署 harness adapter（指令、skills、记忆、工具），把 GEPA、SkillOpt、Meta-Harness、Harness²、ACE、RRSI 等演化方法统一到同一套 RL 式训练循环里。"
+    },
+    "improvement_targets": [
+      "harness",
+      "skills",
+      "memory"
+    ],
+    "research_stages": [
+      "experiment",
+      "analysis"
+    ],
+    "domains": [
+      "general",
+      "coding"
+    ],
+    "code_license": "Apache-2.0",
+    "release_status": "open-source",
+    "verified_at": "2026-12-29",
+    "evidence_url": "https://github.com/Infini-AI-Lab/hermit#readme"
+  },
+  {
+    "name": "CORAL",
+    "repository": "Human-Agent-Society/CORAL",
+    "url": "https://github.com/Human-Agent-Society/CORAL",
+    "category": "infrastructure",
+    "subcategory": "Multi-agent autoresearch orchestration",
+    "description": {
+      "en": "Autoresearch infrastructure running coding agents in isolated git worktrees with a grader daemon scoring every commit, persistent shared attempts/notes/skills, heartbeat reflection, and multi-island migration for open-ended discovery.",
+      "zh": "Autoresearch 基础设施：多个 coding agent 在隔离的 git worktree 中并行实验，grader daemon 对每次提交打分，尝试、笔记与 skills 在共享状态中持久化，并以心跳反思和多岛迁移支持开放式发现。"
+    },
+    "improvement_targets": [
+      "code",
+      "research_artifact",
+      "skills"
+    ],
+    "research_stages": [
+      "experiment",
+      "analysis"
+    ],
+    "domains": [
+      "general",
+      "ml",
+      "coding"
+    ],
+    "code_license": "Apache-2.0",
+    "release_status": "open-source",
+    "verified_at": "2026-12-29",
+    "evidence_url": "https://github.com/Human-Agent-Society/CORAL#readme"
+  },
+  {
+    "name": "Reef",
+    "repository": "Human-Agent-Society/reef",
+    "url": "https://github.com/Human-Agent-Society/reef",
+    "category": "infrastructure",
+    "subcategory": "Continual learning infrastructure",
+    "description": {
+      "en": "Serving-first continual-learning infrastructure: records every model call and its matched feedback, then trains new model weights or evolves the harness (prompts, rules, skills) and publishes evaluation-accepted versions without stopping serving.",
+      "zh": "以在线服务为先的持续学习基础设施：记录每次模型调用及其匹配的反馈，据此训练新权重或演化 harness（prompt、规则、skills），评测通过的版本在不中断服务的情况下发布。"
+    },
+    "improvement_targets": [
+      "model",
+      "harness",
+      "skills",
+      "memory"
+    ],
+    "research_stages": [
+      "experiment",
+      "analysis"
+    ],
+    "domains": [
+      "general",
+      "coding"
+    ],
+    "code_license": "Apache-2.0",
+    "release_status": "open-source",
+    "verified_at": "2026-12-29",
+    "evidence_url": "https://github.com/Human-Agent-Society/reef#readme"
+  },
+  {
+    "name": "Darwin Gödel Machine",
+    "repository": "jennyzzt/dgm",
+    "url": "https://github.com/jennyzzt/dgm",
+    "category": "self_improvement",
+    "subcategory": "Self-referential agent evolution",
+    "description": {
+      "en": "Open-ended archive evolution where a coding agent iteratively rewrites its own codebase — including the code that produces later rewrites — and each variant is empirically validated on coding benchmarks before entering the archive.",
+      "zh": "开放式档案演化：coding agent 迭代改写自身代码库（包括负责产生后续改写的代码），每个变体先在编程基准上实证验证、通过后才进入档案。"
+    },
+    "improvement_targets": [
+      "code",
+      "harness"
+    ],
+    "research_stages": [
+      "experiment",
+      "analysis"
+    ],
+    "domains": [
+      "coding"
+    ],
+    "code_license": "Apache-2.0",
+    "release_status": "open-source",
+    "verified_at": "2026-12-29",
+    "evidence_url": "https://github.com/jennyzzt/dgm#readme"
+  },
+  {
+    "name": "Gödel Agent",
+    "repository": "Arvid-pku/Godel_Agent",
+    "url": "https://github.com/Arvid-pku/Godel_Agent",
+    "category": "self_improvement",
+    "subcategory": "Self-referential agent evolution",
+    "description": {
+      "en": "Self-referential agent that inspects and monkey-patches its own logic at runtime based on task feedback and reward, so the policy that improves the agent is itself editable code rather than a fixed meta-controller.",
+      "zh": "自指 agent：根据任务反馈与奖励在运行时检查并 monkey-patch 自身逻辑，负责改进 agent 的策略本身也是可编辑代码，而非固定的 meta-controller。"
+    },
+    "improvement_targets": [
+      "code",
+      "harness"
+    ],
+    "research_stages": [
+      "experiment",
+      "analysis"
+    ],
+    "domains": [
+      "general",
+      "coding"
+    ],
+    "code_license": "MIT",
+    "release_status": "open-source",
+    "verified_at": "2026-12-29",
+    "evidence_url": "https://github.com/Arvid-pku/Godel_Agent#readme"
+  },
+  {
+    "name": "OpenEvolve",
+    "repository": "algorithmicsuperintelligence/openevolve",
+    "url": "https://github.com/algorithmicsuperintelligence/openevolve",
+    "category": "self_improvement",
+    "subcategory": "General artifact optimization",
+    "description": {
+      "en": "Open AlphaEvolve-style evolutionary coding agent: LLMs mutate marked code blocks while MAP-Elites quality-diversity archives and island populations with migration select candidates against a user-supplied evaluator.",
+      "zh": "开源 AlphaEvolve 式演化 coding agent：LLM 变异标记的代码块，MAP-Elites 质量—多样性档案与带迁移的岛屿种群按用户提供的评测器筛选候选。"
+    },
+    "improvement_targets": [
+      "code",
+      "research_artifact"
+    ],
+    "research_stages": [
+      "experiment",
+      "analysis"
+    ],
+    "domains": [
+      "general",
+      "ml",
+      "coding"
+    ],
+    "code_license": "Apache-2.0",
+    "release_status": "open-source",
+    "verified_at": "2026-12-29",
+    "evidence_url": "https://github.com/algorithmicsuperintelligence/openevolve#readme"
   }
 ]

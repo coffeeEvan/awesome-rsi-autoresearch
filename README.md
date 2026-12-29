@@ -22,7 +22,7 @@ Browse by project role and compare mechanisms through improvement targets, resea
 
 **AutoResearch** automates research work. **Persistent self-improvement** carries system changes into later rounds. **Recursive self-improvement** additionally improves the mechanism that produces improvements. These capabilities can overlap.
 
-The catalog contains 32 projects. Descriptions and code licenses were reviewed against upstream documentation; review dates are recorded per entry. Inclusion does not imply an installation or reproduction result. Entries marked `Restricted source` have noncommercial terms. Model and dataset terms are documented separately upstream.
+The catalog contains 39 projects. Descriptions and code licenses were reviewed against upstream documentation; review dates are recorded per entry. Inclusion does not imply an installation or reproduction result. Entries marked `Restricted source` have noncommercial terms. Model and dataset terms are documented separately upstream.
 
 <a id="research-systems"></a>
 
@@ -60,6 +60,10 @@ Methods and systems that optimize skills, harnesses, code, model weights, or the
 | **[autocontext](https://github.com/greyhaven-ai/autocontext)** | Recursive self-improving harness that runs tasks against evaluation, keeps useful lessons and playbooks, and discards dead ends for later iterations. | `harness` · `memory` | Apache-2.0 |
 | **[HarnessMinusMinus](https://github.com/microsoft/HarnessMinusMinus)** | Recursive self-improvement applied to agent execution graphs to cut end-to-end token usage without changing the underlying model. | `harness` | Apache-2.0 |
 | **[NeoHorse-1](https://github.com/TokenRhythm/NeoHorse)** | Recursive self-improvement via agentic post-training with a routing harness that directs tasks across model capabilities. | `model` · `harness` | Apache-2.0 |
+| **[Gear](https://github.com/rsi-gear/gear)** | Two-level meta-learning framework: task agents run benchmarks in an inner loop while a meta agent proposes harness edits (prompts, tools, workflows) that are evaluated and selected in an outer loop; model-weight training is still experimental. | `harness` · `skills` | MIT |
+| **[Darwin Gödel Machine](https://github.com/jennyzzt/dgm)** | Open-ended archive evolution where a coding agent iteratively rewrites its own codebase — including the code that produces later rewrites — and each variant is empirically validated on coding benchmarks before entering the archive. | `code` · `harness` | Apache-2.0 |
+| **[Gödel Agent](https://github.com/Arvid-pku/Godel_Agent)** | Self-referential agent that inspects and monkey-patches its own logic at runtime based on task feedback and reward, so the policy that improves the agent is itself editable code rather than a fixed meta-controller. | `code` · `harness` | MIT |
+| **[OpenEvolve](https://github.com/algorithmicsuperintelligence/openevolve)** | Open AlphaEvolve-style evolutionary coding agent: LLMs mutate marked code blocks while MAP-Elites quality-diversity archives and island populations with migration select candidates against a user-supplied evaluator. | `code` · `research_artifact` | Apache-2.0 |
 
 <a id="research-components"></a>
 
@@ -84,6 +88,9 @@ Agent runtimes, workflow orchestration, harness extensions, and training infrast
 | **[Agent Lightning](https://github.com/microsoft/agent-lightning)** | Training infrastructure for improving agents, including reinforcement learning and coding-agent examples. | `model` | MIT |
 | **[SoL-Pi](https://github.com/NVlabs/SoL-Pi)** | Pi extension for action fusion, observation packing, evidence-preserving reduction, and online context compaction. | `harness` | MIT |
 | **[PenguinHarness](https://github.com/Prism-Shadow/penguin-harness)** | Harness OS hosting many agent apps on shared model tokens and memory, with built-in RSI algorithms that tune agents while the model stays fixed. | `harness` · `memory` · `skills` | Apache-2.0 |
+| **[Hermit](https://github.com/Infini-AI-Lab/hermit)** | Trains, evaluates, and deploys external harness adapters (instructions, skills, memory, tools) around a frozen model and harness, unifying GEPA, SkillOpt, Meta-Harness, Harness², ACE, RRSI and other evolution methods in one RL-style loop. | `harness` · `skills` · `memory` | Apache-2.0 |
+| **[CORAL](https://github.com/Human-Agent-Society/CORAL)** | Autoresearch infrastructure running coding agents in isolated git worktrees with a grader daemon scoring every commit, persistent shared attempts/notes/skills, heartbeat reflection, and multi-island migration for open-ended discovery. | `code` · `research_artifact` · `skills` | Apache-2.0 |
+| **[Reef](https://github.com/Human-Agent-Society/reef)** | Serving-first continual-learning infrastructure: records every model call and its matched feedback, then trains new model weights or evolves the harness (prompts, rules, skills) and publishes evaluation-accepted versions without stopping serving. | `model` · `harness` · `skills` | Apache-2.0 |
 
 <a id="benchmarks"></a>
 
