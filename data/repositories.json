@@ -997,5 +997,175 @@
     "release_status": "open-source",
     "verified_at": "2026-12-29",
     "evidence_url": "https://github.com/algorithmicsuperintelligence/openevolve#readme"
+  },
+  {
+    "name": "ScienceBuddy",
+    "repository": "Gen-Verse/ScienceBuddy",
+    "url": "https://github.com/Gen-Verse/ScienceBuddy",
+    "category": "self_improvement",
+    "subcategory": "Model and harness co-evolution",
+    "description": {
+      "en": "Double-recursive RSI for scientific agents: an inner loop proposes and selects Python harness programs against fixed validation tasks with the model frozen, then an outer loop GRPO-trains the task model under the selected harness and feeds it back into harness improvement.",
+      "zh": "双重递归 RSI：内层在模型冻结时提出并按固定验证任务筛选 Python harness 程序，外层在选定 harness 下用 GRPO 训练任务模型，再把更新后的模型送回 harness 改进。"
+    },
+    "improvement_targets": [
+      "harness",
+      "model"
+    ],
+    "research_stages": [
+      "experiment",
+      "analysis"
+    ],
+    "domains": [
+      "general",
+      "ml"
+    ],
+    "code_license": "MIT",
+    "release_status": "open-source",
+    "verified_at": "2026-12-30",
+    "evidence_url": "https://github.com/Gen-Verse/ScienceBuddy#readme"
+  },
+  {
+    "name": "OpenRSI",
+    "repository": "FrontisAI/OpenRSI",
+    "url": "https://github.com/FrontisAI/OpenRSI",
+    "category": "self_improvement",
+    "subcategory": "Model and harness co-evolution",
+    "description": {
+      "en": "AI4AI stack coupling a meta-model trained for evolutionary ML search (draft/improve/debug/crossover), experience-evolving harness skills distilled from past errors, and evidence-driven discovery loops that use parent-vs-best trial history, failures and cost to pick the next experiment; original material is CC BY-NC 4.0 (EDL code MIT).",
+      "zh": "AI4AI 栈：为演化式 ML 搜索训练的 meta-model（起草/改进/调试/交叉）、从过往错误蒸馏经验的 harness skills，以及用父代与最优对比、失败与成本决定下一步实验的证据驱动发现循环；原创材料为 CC BY-NC 4.0（EDL 代码为 MIT）。"
+    },
+    "improvement_targets": [
+      "model",
+      "harness",
+      "skills",
+      "memory"
+    ],
+    "research_stages": [
+      "experiment",
+      "analysis"
+    ],
+    "domains": [
+      "ml",
+      "coding"
+    ],
+    "code_license": "CC-BY-NC-4.0",
+    "release_status": "restricted-source",
+    "verified_at": "2026-12-30",
+    "evidence_url": "https://github.com/FrontisAI/OpenRSI#readme"
+  },
+  {
+    "name": "AgentEvolver",
+    "repository": "modelscope/AgentEvolver",
+    "url": "https://github.com/modelscope/AgentEvolver",
+    "category": "infrastructure",
+    "subcategory": "Agent training infrastructure",
+    "description": {
+      "en": "Self-evolving agent training framework unifying self-questioning (automatic task generation in the environment), self-navigating (cross-task experience reuse to guide rollouts) and self-attributing (trajectory credit assignment for policy optimization).",
+      "zh": "自进化 agent 训练框架：self-questioning 在环境中自动生成任务，self-navigating 复用跨任务经验引导 rollout，self-attributing 对轨迹做信用分配以优化策略。"
+    },
+    "improvement_targets": [
+      "model",
+      "memory",
+      "environment"
+    ],
+    "research_stages": [
+      "experiment",
+      "analysis"
+    ],
+    "domains": [
+      "general"
+    ],
+    "code_license": "Apache-2.0",
+    "release_status": "open-source",
+    "verified_at": "2026-12-30",
+    "evidence_url": "https://github.com/modelscope/AgentEvolver#readme"
+  },
+  {
+    "name": "EvoAgentX",
+    "repository": "ANative-Lab/EvoAgentX",
+    "url": "https://github.com/ANative-Lab/EvoAgentX",
+    "category": "infrastructure",
+    "subcategory": "Workflow orchestration",
+    "description": {
+      "en": "Framework that auto-constructs multi-agent workflows from a goal, scores them with built-in evaluators, and evolves workflow structure and prompts with self-evolving algorithms, with short/long-term memory modules.",
+      "zh": "从目标自动构建多 agent workflow、用内置评测器打分、再以自进化算法演化 workflow 结构与 prompt 的框架，带长短期记忆模块。"
+    },
+    "improvement_targets": [
+      "harness",
+      "memory"
+    ],
+    "research_stages": [
+      "experiment",
+      "analysis"
+    ],
+    "domains": [
+      "general"
+    ],
+    "code_license": "MIT",
+    "release_status": "open-source",
+    "verified_at": "2026-12-30",
+    "evidence_url": "https://github.com/ANative-Lab/EvoAgentX#readme"
+  },
+  {
+    "name": "AutoResearch (EvoMap)",
+    "repository": "EvoMap/AutoResearch",
+    "url": "https://github.com/EvoMap/AutoResearch",
+    "category": "research_systems",
+    "subcategory": "End-to-end research",
+    "description": {
+      "en": "Stateful, recoverable research workflow: cross-domain idea generation intersecting external signals with a local knowledge base, independent multi-model cross-review, pilot-before-scaling experiments, and an on-disk evidence package preserving negative results.",
+      "zh": "有状态、可恢复的科研 workflow：外部信号与本地知识库相交做跨域 idea 生成、多模型独立交叉评审、先 pilot 再放大实验，并把含负结果的证据包落盘保存。"
+    },
+    "improvement_targets": [
+      "research_artifact",
+      "memory"
+    ],
+    "research_stages": [
+      "literature",
+      "ideation",
+      "experiment",
+      "analysis",
+      "review"
+    ],
+    "domains": [
+      "ml"
+    ],
+    "code_license": "Apache-2.0",
+    "release_status": "open-source",
+    "verified_at": "2026-12-30",
+    "evidence_url": "https://github.com/EvoMap/AutoResearch#readme"
+  },
+  {
+    "name": "EvoScientist",
+    "repository": "EvoScientist/EvoScientist",
+    "url": "https://github.com/EvoScientist/EvoScientist",
+    "category": "research_systems",
+    "subcategory": "Research workbench",
+    "description": {
+      "en": "Self-evolving research agent with specialist sub-agents for planning, literature, coding, debugging and writing; it distills each session into a linked memory graph, proposes reusable AutoSkills for review, and uses goal/rubric graders to drive revisions.",
+      "zh": "自进化科研 agent：规划、文献、编码、调试、写作等专家子 agent 分工；每轮会话蒸馏进关联记忆图、提出可复用的 AutoSkills 待审，并用 goal/rubric 评分器驱动修订。"
+    },
+    "improvement_targets": [
+      "memory",
+      "skills",
+      "research_artifact"
+    ],
+    "research_stages": [
+      "literature",
+      "ideation",
+      "experiment",
+      "analysis",
+      "writing",
+      "review"
+    ],
+    "domains": [
+      "general",
+      "ml"
+    ],
+    "code_license": "Apache-2.0",
+    "release_status": "open-source",
+    "verified_at": "2026-12-30",
+    "evidence_url": "https://github.com/EvoScientist/EvoScientist#readme"
   }
 ]

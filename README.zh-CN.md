@@ -22,7 +22,7 @@
 
 **AutoResearch** 指科研工作自动化；**持续自改进** 指系统改变保留到下一轮；**严格 RSI** 则要求负责产生改进的机制本身也被改进。一个项目可以同时具备这些能力。
 
-目录包含 39 个项目。描述与许可证根据上游文档核查，条目核查日期见数据文件；收录不代表完成了安装或论文复现。`受限源码` 条目有非商业许可，模型和数据的条款需分别查看上游说明。
+目录包含 45 个项目。描述与许可证根据上游文档核查，条目核查日期见数据文件；收录不代表完成了安装或论文复现。`受限源码` 条目有非商业许可，模型和数据的条款需分别查看上游说明。
 
 <a id="research-systems"></a>
 
@@ -40,6 +40,8 @@
 | **[autoresearch](https://github.com/karpathy/autoresearch)** | 极简实验循环：agent 修改 LLM 训练代码、按固定五分钟预算训练、按实测改进保留或丢弃改动。上游无许可证文件。 | `code` · `research_artifact` | No license file |
 | **[AI Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2)** | 端到端自动科研系统，用实验树搜索从假设生成走到论文写作，采用自定义源码许可。 | `research_artifact` | AI Scientist Source Code License · 受限源码 |
 | **[Agentic Scientist](https://github.com/SakanaAI/AI-Scientist-v3)** | 把 coding agent 当作科学家编排：从任务规格出发提出想法、做实验、按 rubric 评测，再跑基线、消融与封存终评并写论文，全程在一个运行目录内。 | `research_artifact` · `code` | Apache-2.0 |
+| **[AutoResearch (EvoMap)](https://github.com/EvoMap/AutoResearch)** | 有状态、可恢复的科研 workflow：外部信号与本地知识库相交做跨域 idea 生成、多模型独立交叉评审、先 pilot 再放大实验，并把含负结果的证据包落盘保存。 | `research_artifact` · `memory` | Apache-2.0 |
+| **[EvoScientist](https://github.com/EvoScientist/EvoScientist)** | 自进化科研 agent：规划、文献、编码、调试、写作等专家子 agent 分工；每轮会话蒸馏进关联记忆图、提出可复用的 AutoSkills 待审，并用 goal/rubric 评分器驱动修订。 | `memory` · `skills` · `research_artifact` | Apache-2.0 |
 
 <a id="self-improvement"></a>
 
@@ -64,6 +66,8 @@
 | **[Darwin Gödel Machine](https://github.com/jennyzzt/dgm)** | 开放式档案演化：coding agent 迭代改写自身代码库（包括负责产生后续改写的代码），每个变体先在编程基准上实证验证、通过后才进入档案。 | `code` · `harness` | Apache-2.0 |
 | **[Gödel Agent](https://github.com/Arvid-pku/Godel_Agent)** | 自指 agent：根据任务反馈与奖励在运行时检查并 monkey-patch 自身逻辑，负责改进 agent 的策略本身也是可编辑代码，而非固定的 meta-controller。 | `code` · `harness` | MIT |
 | **[OpenEvolve](https://github.com/algorithmicsuperintelligence/openevolve)** | 开源 AlphaEvolve 式演化 coding agent：LLM 变异标记的代码块，MAP-Elites 质量—多样性档案与带迁移的岛屿种群按用户提供的评测器筛选候选。 | `code` · `research_artifact` | Apache-2.0 |
+| **[ScienceBuddy](https://github.com/Gen-Verse/ScienceBuddy)** | 双重递归 RSI：内层在模型冻结时提出并按固定验证任务筛选 Python harness 程序，外层在选定 harness 下用 GRPO 训练任务模型，再把更新后的模型送回 harness 改进。 | `harness` · `model` | MIT |
+| **[OpenRSI](https://github.com/FrontisAI/OpenRSI)** | AI4AI 栈：为演化式 ML 搜索训练的 meta-model（起草/改进/调试/交叉）、从过往错误蒸馏经验的 harness skills，以及用父代与最优对比、失败与成本决定下一步实验的证据驱动发现循环；原创材料为 CC BY-NC 4.0（EDL 代码为 MIT）。 | `model` · `harness` · `skills` | CC-BY-NC-4.0 · 受限源码 |
 
 <a id="research-components"></a>
 
@@ -91,6 +95,8 @@ Agent 运行框架、工作流编排、harness 扩展和训练基础设施。
 | **[Hermit](https://github.com/Infini-AI-Lab/hermit)** | 在冻结的模型与原 harness 外训练、评测并部署 harness adapter（指令、skills、记忆、工具），把 GEPA、SkillOpt、Meta-Harness、Harness²、ACE、RRSI 等演化方法统一到同一套 RL 式训练循环里。 | `harness` · `skills` · `memory` | Apache-2.0 |
 | **[CORAL](https://github.com/Human-Agent-Society/CORAL)** | Autoresearch 基础设施：多个 coding agent 在隔离的 git worktree 中并行实验，grader daemon 对每次提交打分，尝试、笔记与 skills 在共享状态中持久化，并以心跳反思和多岛迁移支持开放式发现。 | `code` · `research_artifact` · `skills` | Apache-2.0 |
 | **[Reef](https://github.com/Human-Agent-Society/reef)** | 以在线服务为先的持续学习基础设施：记录每次模型调用及其匹配的反馈，据此训练新权重或演化 harness（prompt、规则、skills），评测通过的版本在不中断服务的情况下发布。 | `model` · `harness` · `skills` | Apache-2.0 |
+| **[AgentEvolver](https://github.com/modelscope/AgentEvolver)** | 自进化 agent 训练框架：self-questioning 在环境中自动生成任务，self-navigating 复用跨任务经验引导 rollout，self-attributing 对轨迹做信用分配以优化策略。 | `model` · `memory` · `environment` | Apache-2.0 |
+| **[EvoAgentX](https://github.com/ANative-Lab/EvoAgentX)** | 从目标自动构建多 agent workflow、用内置评测器打分、再以自进化算法演化 workflow 结构与 prompt 的框架，带长短期记忆模块。 | `harness` · `memory` | MIT |
 
 <a id="benchmarks"></a>
 

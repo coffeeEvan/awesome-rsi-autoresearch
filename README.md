@@ -22,7 +22,7 @@ Browse by project role and compare mechanisms through improvement targets, resea
 
 **AutoResearch** automates research work. **Persistent self-improvement** carries system changes into later rounds. **Recursive self-improvement** additionally improves the mechanism that produces improvements. These capabilities can overlap.
 
-The catalog contains 39 projects. Descriptions and code licenses were reviewed against upstream documentation; review dates are recorded per entry. Inclusion does not imply an installation or reproduction result. Entries marked `Restricted source` have noncommercial terms. Model and dataset terms are documented separately upstream.
+The catalog contains 45 projects. Descriptions and code licenses were reviewed against upstream documentation; review dates are recorded per entry. Inclusion does not imply an installation or reproduction result. Entries marked `Restricted source` have noncommercial terms. Model and dataset terms are documented separately upstream.
 
 <a id="research-systems"></a>
 
@@ -40,6 +40,8 @@ Systems that propose research questions or hypotheses, organize experiments, and
 | **[autoresearch](https://github.com/karpathy/autoresearch)** | Minimal loop where an agent edits LLM training code, trains for a fixed five-minute budget, and keeps or discards each change by measured improvement. No license file upstream. | `code` · `research_artifact` | No license file |
 | **[AI Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2)** | End-to-end agentic discovery system using tree search over experiments, from hypothesis generation to manuscript writing, under a custom source license. | `research_artifact` | AI Scientist Source Code License · Restricted source |
 | **[Agentic Scientist](https://github.com/SakanaAI/AI-Scientist-v3)** | Orchestrates coding agents as scientists from a task spec: propose, experiment, evaluate against a rubric, then baselines, ablations, sealed final evaluation, and paper writing in one run directory. | `research_artifact` · `code` | Apache-2.0 |
+| **[AutoResearch (EvoMap)](https://github.com/EvoMap/AutoResearch)** | Stateful, recoverable research workflow: cross-domain idea generation intersecting external signals with a local knowledge base, independent multi-model cross-review, pilot-before-scaling experiments, and an on-disk evidence package preserving negative results. | `research_artifact` · `memory` | Apache-2.0 |
+| **[EvoScientist](https://github.com/EvoScientist/EvoScientist)** | Self-evolving research agent with specialist sub-agents for planning, literature, coding, debugging and writing; it distills each session into a linked memory graph, proposes reusable AutoSkills for review, and uses goal/rubric graders to drive revisions. | `memory` · `skills` · `research_artifact` | Apache-2.0 |
 
 <a id="self-improvement"></a>
 
@@ -64,6 +66,8 @@ Methods and systems that optimize skills, harnesses, code, model weights, or the
 | **[Darwin Gödel Machine](https://github.com/jennyzzt/dgm)** | Open-ended archive evolution where a coding agent iteratively rewrites its own codebase — including the code that produces later rewrites — and each variant is empirically validated on coding benchmarks before entering the archive. | `code` · `harness` | Apache-2.0 |
 | **[Gödel Agent](https://github.com/Arvid-pku/Godel_Agent)** | Self-referential agent that inspects and monkey-patches its own logic at runtime based on task feedback and reward, so the policy that improves the agent is itself editable code rather than a fixed meta-controller. | `code` · `harness` | MIT |
 | **[OpenEvolve](https://github.com/algorithmicsuperintelligence/openevolve)** | Open AlphaEvolve-style evolutionary coding agent: LLMs mutate marked code blocks while MAP-Elites quality-diversity archives and island populations with migration select candidates against a user-supplied evaluator. | `code` · `research_artifact` | Apache-2.0 |
+| **[ScienceBuddy](https://github.com/Gen-Verse/ScienceBuddy)** | Double-recursive RSI for scientific agents: an inner loop proposes and selects Python harness programs against fixed validation tasks with the model frozen, then an outer loop GRPO-trains the task model under the selected harness and feeds it back into harness improvement. | `harness` · `model` | MIT |
+| **[OpenRSI](https://github.com/FrontisAI/OpenRSI)** | AI4AI stack coupling a meta-model trained for evolutionary ML search (draft/improve/debug/crossover), experience-evolving harness skills distilled from past errors, and evidence-driven discovery loops that use parent-vs-best trial history, failures and cost to pick the next experiment; original material is CC BY-NC 4.0 (EDL code MIT). | `model` · `harness` · `skills` | CC-BY-NC-4.0 · Restricted source |
 
 <a id="research-components"></a>
 
@@ -91,6 +95,8 @@ Agent runtimes, workflow orchestration, harness extensions, and training infrast
 | **[Hermit](https://github.com/Infini-AI-Lab/hermit)** | Trains, evaluates, and deploys external harness adapters (instructions, skills, memory, tools) around a frozen model and harness, unifying GEPA, SkillOpt, Meta-Harness, Harness², ACE, RRSI and other evolution methods in one RL-style loop. | `harness` · `skills` · `memory` | Apache-2.0 |
 | **[CORAL](https://github.com/Human-Agent-Society/CORAL)** | Autoresearch infrastructure running coding agents in isolated git worktrees with a grader daemon scoring every commit, persistent shared attempts/notes/skills, heartbeat reflection, and multi-island migration for open-ended discovery. | `code` · `research_artifact` · `skills` | Apache-2.0 |
 | **[Reef](https://github.com/Human-Agent-Society/reef)** | Serving-first continual-learning infrastructure: records every model call and its matched feedback, then trains new model weights or evolves the harness (prompts, rules, skills) and publishes evaluation-accepted versions without stopping serving. | `model` · `harness` · `skills` | Apache-2.0 |
+| **[AgentEvolver](https://github.com/modelscope/AgentEvolver)** | Self-evolving agent training framework unifying self-questioning (automatic task generation in the environment), self-navigating (cross-task experience reuse to guide rollouts) and self-attributing (trajectory credit assignment for policy optimization). | `model` · `memory` · `environment` | Apache-2.0 |
+| **[EvoAgentX](https://github.com/ANative-Lab/EvoAgentX)** | Framework that auto-constructs multi-agent workflows from a goal, scores them with built-in evaluators, and evolves workflow structure and prompts with self-evolving algorithms, with short/long-term memory modules. | `harness` · `memory` | MIT |
 
 <a id="benchmarks"></a>
 
