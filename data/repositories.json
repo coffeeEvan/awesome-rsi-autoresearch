@@ -1167,5 +1167,194 @@
     "release_status": "open-source",
     "verified_at": "2026-12-30",
     "evidence_url": "https://github.com/EvoScientist/EvoScientist#readme"
+  },
+  {
+    "name": "Harness²",
+    "repository": "google-research/harness2",
+    "url": "https://github.com/google-research/harness2",
+    "category": "self_improvement",
+    "subcategory": "Harness and code evolution",
+    "description": {
+      "en": "Recursive agent harnessing with fixed model weights: task-level Propose–Probe–Compose edits eight harness components (prompt, guardrails, memory, tools, subagents, skills, scripts, plugins) from execution contrasts without ground truth, and harnessing-level recursion carries adopted harnesses and lessons into future refinement.",
+      "zh": "模型权重固定下的递归 agent harnessing：任务级 Propose–Probe–Compose 依据执行对照、无需真值地编辑八个 harness 组件（提示、护栏、记忆、工具、子 agent、skills、脚本、插件），harnessing 级递归把已采纳的 harness 与经验带入后续改进。"
+    },
+    "improvement_targets": [
+      "harness",
+      "memory",
+      "skills",
+      "code"
+    ],
+    "research_stages": [],
+    "domains": [
+      "general",
+      "coding"
+    ],
+    "code_license": "Apache-2.0",
+    "release_status": "open-source",
+    "verified_at": "2026-12-31",
+    "evidence_url": "https://github.com/google-research/harness2#readme"
+  },
+  {
+    "name": "GEPA",
+    "repository": "gepa-ai/gepa",
+    "url": "https://github.com/gepa-ai/gepa",
+    "category": "self_improvement",
+    "subcategory": "General artifact optimization",
+    "description": {
+      "en": "Genetic-Pareto reflective optimizer for any text parameter (prompts, code, agent architectures, configs): an LLM reads full execution traces to diagnose failures and propose mutations, with Pareto-frontier selection and system-aware merge instead of collapsing traces to a scalar reward.",
+      "zh": "面向任意文本参数（提示、代码、agent 架构、配置）的 Genetic-Pareto 反思式优化器：LLM 读取完整执行轨迹诊断失败并提出变异，用 Pareto 前沿选择与系统感知合并代替把轨迹压成单一标量奖励。"
+    },
+    "improvement_targets": [
+      "harness",
+      "code",
+      "skills"
+    ],
+    "research_stages": [
+      "experiment",
+      "analysis"
+    ],
+    "domains": [
+      "general",
+      "ml",
+      "coding"
+    ],
+    "code_license": "MIT",
+    "release_status": "open-source",
+    "verified_at": "2026-12-31",
+    "evidence_url": "https://github.com/gepa-ai/gepa#readme"
+  },
+  {
+    "name": "AutoHarness",
+    "repository": "tigerless-labs/autoharness",
+    "url": "https://github.com/tigerless-labs/autoharness",
+    "category": "self_improvement",
+    "subcategory": "Skill optimization",
+    "description": {
+      "en": "Self-learning skill layer for Claude Code: distills skills from real sessions, merges same-scenario skills instead of stacking duplicates, updates them in use and prunes unused ones, touching only skills it authored and validating by adherence in later work rather than a held-out benchmark.",
+      "zh": "Claude Code 的自学习 skill 层：从真实会话蒸馏 skills、合并同场景 skill 而非堆叠近重复项、在使用中更新并剪除不再被用的，只动自己写的 skills，并以后续工作中的遵循情况而非留出基准验证。"
+    },
+    "improvement_targets": [
+      "skills",
+      "memory"
+    ],
+    "research_stages": [],
+    "domains": [
+      "general",
+      "coding"
+    ],
+    "code_license": "MIT",
+    "release_status": "open-source",
+    "verified_at": "2026-12-31",
+    "evidence_url": "https://github.com/tigerless-labs/autoharness#readme"
+  },
+  {
+    "name": "Agent Laboratory",
+    "repository": "SamuelSchmidgall/AgentLaboratory",
+    "url": "https://github.com/SamuelSchmidgall/AgentLaboratory",
+    "category": "research_systems",
+    "subcategory": "End-to-end research",
+    "description": {
+      "en": "End-to-end autonomous research workflow from a human-provided idea through literature review, experimentation and report writing, with specialized agents, optional human feedback at each stage, checkpoint saves and AgentRxiv for agents to build on each other's research.",
+      "zh": "从人给定的想法出发，贯穿文献综述、实验与报告写作的端到端自主科研工作流：专家 agent 分工、各阶段可加人工反馈、支持检查点保存，并有 AgentRxiv 让 agent 在彼此研究之上累进。"
+    },
+    "improvement_targets": [
+      "research_artifact",
+      "code"
+    ],
+    "research_stages": [
+      "literature",
+      "ideation",
+      "experiment",
+      "analysis",
+      "writing"
+    ],
+    "domains": [
+      "general",
+      "ml"
+    ],
+    "code_license": "MIT",
+    "release_status": "open-source",
+    "verified_at": "2026-12-31",
+    "evidence_url": "https://github.com/SamuelSchmidgall/AgentLaboratory#readme"
+  },
+  {
+    "name": "SenseNova-RoboRSI",
+    "repository": "OpenSenseNova/SenseNova-RoboRSI",
+    "url": "https://github.com/OpenSenseNova/SenseNova-RoboRSI",
+    "category": "self_improvement",
+    "subcategory": "Model and harness co-evolution",
+    "description": {
+      "en": "Embodied-agent RSI framework on a shared runtime: with model parameters fixed, execution traces refine harness action prediction, planning, feedback and memory, validated changes carry into the next version, and filtered interaction traces then fine-tune the embodied model to the updated harness.",
+      "zh": "基于共享运行时的具身 agent RSI 框架：模型参数固定时用执行轨迹改进 harness 的动作预测、规划、反馈与记忆，验证通过的改动带入下一版本，再用筛选后的交互轨迹微调具身模型以适配更新后的 harness。"
+    },
+    "improvement_targets": [
+      "model",
+      "harness",
+      "memory"
+    ],
+    "research_stages": [
+      "experiment",
+      "analysis"
+    ],
+    "domains": [
+      "general",
+      "engineering"
+    ],
+    "code_license": "Apache-2.0",
+    "release_status": "open-source",
+    "verified_at": "2026-12-31",
+    "evidence_url": "https://github.com/OpenSenseNova/SenseNova-RoboRSI#readme"
+  },
+  {
+    "name": "Continual Harness",
+    "repository": "sethkarten/continual-harness",
+    "url": "https://github.com/sethkarten/continual-harness",
+    "category": "self_improvement",
+    "subcategory": "Harness and memory evolution",
+    "description": {
+      "en": "Reset-free online harness adaptation: every window of steps, a same-model Refiner reads the recent trajectory, identifies failure signatures and CRUD-edits the system prompt, sub-agents, skills and memory in place mid-episode, with bootstrap from a prior run's evolved harness.",
+      "zh": "无重置的在线 harness 适配：每隔一个步数窗口，同模型的 Refiner 读取近期轨迹、识别失败模式，并在 episode 中途原地 CRUD 编辑系统提示、子 agent、skills 与记忆，可从上一轮进化出的 harness 引导启动。"
+    },
+    "improvement_targets": [
+      "harness",
+      "skills",
+      "memory"
+    ],
+    "research_stages": [],
+    "domains": [
+      "general"
+    ],
+    "code_license": "MIT",
+    "release_status": "open-source",
+    "verified_at": "2026-12-31",
+    "evidence_url": "https://github.com/sethkarten/continual-harness#readme"
+  },
+  {
+    "name": "AgentDescent",
+    "repository": "ThinkFlowLab/agentdescent",
+    "url": "https://github.com/ThinkFlowLab/agentdescent",
+    "category": "self_improvement",
+    "subcategory": "Harness and code evolution",
+    "description": {
+      "en": "Parallel asynchronous self-evolution treating diffs as gradients: N workers propose edits to prompts, skills, agent directories or code against user examples, one aggregator merges them conflict-resolved into a git-backed versioned artifact, and a held-out gate decides what is kept.",
+      "zh": "把 diff 当梯度的并行异步自进化：N 个 worker 针对用户样例并行提出对提示、skills、agent 目录或代码的编辑，一个 aggregator 做冲突消解后合并进 git 版本化产物，再由留出集关卡决定保留什么。"
+    },
+    "improvement_targets": [
+      "harness",
+      "skills",
+      "code"
+    ],
+    "research_stages": [
+      "experiment",
+      "analysis"
+    ],
+    "domains": [
+      "general",
+      "coding"
+    ],
+    "code_license": "MIT",
+    "release_status": "open-source",
+    "verified_at": "2026-12-31",
+    "evidence_url": "https://github.com/ThinkFlowLab/agentdescent#readme"
   }
 ]

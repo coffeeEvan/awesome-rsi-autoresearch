@@ -22,7 +22,7 @@
 
 **AutoResearch** 指科研工作自动化；**持续自改进** 指系统改变保留到下一轮；**严格 RSI** 则要求负责产生改进的机制本身也被改进。一个项目可以同时具备这些能力。
 
-目录包含 45 个项目。描述与许可证根据上游文档核查，条目核查日期见数据文件；收录不代表完成了安装或论文复现。`受限源码` 条目有非商业许可，模型和数据的条款需分别查看上游说明。
+目录包含 52 个项目。描述与许可证根据上游文档核查，条目核查日期见数据文件；收录不代表完成了安装或论文复现。`受限源码` 条目有非商业许可，模型和数据的条款需分别查看上游说明。
 
 <a id="research-systems"></a>
 
@@ -42,6 +42,7 @@
 | **[Agentic Scientist](https://github.com/SakanaAI/AI-Scientist-v3)** | 把 coding agent 当作科学家编排：从任务规格出发提出想法、做实验、按 rubric 评测，再跑基线、消融与封存终评并写论文，全程在一个运行目录内。 | `research_artifact` · `code` | Apache-2.0 |
 | **[AutoResearch (EvoMap)](https://github.com/EvoMap/AutoResearch)** | 有状态、可恢复的科研 workflow：外部信号与本地知识库相交做跨域 idea 生成、多模型独立交叉评审、先 pilot 再放大实验，并把含负结果的证据包落盘保存。 | `research_artifact` · `memory` | Apache-2.0 |
 | **[EvoScientist](https://github.com/EvoScientist/EvoScientist)** | 自进化科研 agent：规划、文献、编码、调试、写作等专家子 agent 分工；每轮会话蒸馏进关联记忆图、提出可复用的 AutoSkills 待审，并用 goal/rubric 评分器驱动修订。 | `memory` · `skills` · `research_artifact` | Apache-2.0 |
+| **[Agent Laboratory](https://github.com/SamuelSchmidgall/AgentLaboratory)** | 从人给定的想法出发，贯穿文献综述、实验与报告写作的端到端自主科研工作流：专家 agent 分工、各阶段可加人工反馈、支持检查点保存，并有 AgentRxiv 让 agent 在彼此研究之上累进。 | `research_artifact` · `code` | MIT |
 
 <a id="self-improvement"></a>
 
@@ -68,6 +69,12 @@
 | **[OpenEvolve](https://github.com/algorithmicsuperintelligence/openevolve)** | 开源 AlphaEvolve 式演化 coding agent：LLM 变异标记的代码块，MAP-Elites 质量—多样性档案与带迁移的岛屿种群按用户提供的评测器筛选候选。 | `code` · `research_artifact` | Apache-2.0 |
 | **[ScienceBuddy](https://github.com/Gen-Verse/ScienceBuddy)** | 双重递归 RSI：内层在模型冻结时提出并按固定验证任务筛选 Python harness 程序，外层在选定 harness 下用 GRPO 训练任务模型，再把更新后的模型送回 harness 改进。 | `harness` · `model` | MIT |
 | **[OpenRSI](https://github.com/FrontisAI/OpenRSI)** | AI4AI 栈：为演化式 ML 搜索训练的 meta-model（起草/改进/调试/交叉）、从过往错误蒸馏经验的 harness skills，以及用父代与最优对比、失败与成本决定下一步实验的证据驱动发现循环；原创材料为 CC BY-NC 4.0（EDL 代码为 MIT）。 | `model` · `harness` · `skills` | CC-BY-NC-4.0 · 受限源码 |
+| **[Harness²](https://github.com/google-research/harness2)** | 模型权重固定下的递归 agent harnessing：任务级 Propose–Probe–Compose 依据执行对照、无需真值地编辑八个 harness 组件（提示、护栏、记忆、工具、子 agent、skills、脚本、插件），harnessing 级递归把已采纳的 harness 与经验带入后续改进。 | `harness` · `memory` · `skills` | Apache-2.0 |
+| **[GEPA](https://github.com/gepa-ai/gepa)** | 面向任意文本参数（提示、代码、agent 架构、配置）的 Genetic-Pareto 反思式优化器：LLM 读取完整执行轨迹诊断失败并提出变异，用 Pareto 前沿选择与系统感知合并代替把轨迹压成单一标量奖励。 | `harness` · `code` · `skills` | MIT |
+| **[AutoHarness](https://github.com/tigerless-labs/autoharness)** | Claude Code 的自学习 skill 层：从真实会话蒸馏 skills、合并同场景 skill 而非堆叠近重复项、在使用中更新并剪除不再被用的，只动自己写的 skills，并以后续工作中的遵循情况而非留出基准验证。 | `skills` · `memory` | MIT |
+| **[SenseNova-RoboRSI](https://github.com/OpenSenseNova/SenseNova-RoboRSI)** | 基于共享运行时的具身 agent RSI 框架：模型参数固定时用执行轨迹改进 harness 的动作预测、规划、反馈与记忆，验证通过的改动带入下一版本，再用筛选后的交互轨迹微调具身模型以适配更新后的 harness。 | `model` · `harness` · `memory` | Apache-2.0 |
+| **[Continual Harness](https://github.com/sethkarten/continual-harness)** | 无重置的在线 harness 适配：每隔一个步数窗口，同模型的 Refiner 读取近期轨迹、识别失败模式，并在 episode 中途原地 CRUD 编辑系统提示、子 agent、skills 与记忆，可从上一轮进化出的 harness 引导启动。 | `harness` · `skills` · `memory` | MIT |
+| **[AgentDescent](https://github.com/ThinkFlowLab/agentdescent)** | 把 diff 当梯度的并行异步自进化：N 个 worker 针对用户样例并行提出对提示、skills、agent 目录或代码的编辑，一个 aggregator 做冲突消解后合并进 git 版本化产物，再由留出集关卡决定保留什么。 | `harness` · `skills` · `code` | MIT |
 
 <a id="research-components"></a>
 
